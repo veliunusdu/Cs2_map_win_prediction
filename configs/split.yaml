@@ -1,0 +1,22 @@
+split_strategy: time_based_match_level
+created_at: "2026-02-04"
+date_column: date
+id_column: match_id
+
+splits:
+  train:
+    start: "2025-11-01"
+    end:   "2026-01-20"
+    ids_file: "splits/train_match_ids.csv"
+  val:
+    start: "2026-01-20"
+    end:   "2026-01-27"
+    ids_file: "splits/val_match_ids.csv"
+  test:
+    start: "2026-01-27"
+    end:   "2026-02-03"
+    ids_file: "splits/test_match_ids.csv"
+
+notes:
+  - "Split by match_id to prevent leakage across maps within same match."
+  - "Ordering bias mitigated via team swap augmentation (is_swapped column)."

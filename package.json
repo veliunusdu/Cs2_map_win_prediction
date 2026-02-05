@@ -1,0 +1,19 @@
+{
+  "name": "cs2_map_win_prob",
+  "version": "1.0.0",
+  "description": "CS2 Map Win Probability Prediction - Map-level analysis",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/pilot_fetch.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veliunusdu/Cs2_map_win_prediction.git"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.58.1"
+  }
+}
