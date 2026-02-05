@@ -1,0 +1,870 @@
+date,team_a,team_b,total_maps,a_map_wins,maps_played,team_a_series_win,score_text
+2025-11-01 09:00:00+00:00,Partizan,FUT,2,0,"['nuke', 'mirage']",0,0-2
+2025-11-01 09:00:00+00:00,SAW,GamerLegion,2,1,"['nuke', 'overpass']",0,1-1
+2025-11-01 09:30:00+00:00,VRSoholics,CPH Wolves,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-01 11:30:00+00:00,SPARTA,NOVAQ,2,1,"['ancient', 'nuke']",0,1-1
+2025-11-01 12:10:00+00:00,CYBERSHOKE,Venom,2,0,"['ancient', 'nuke']",0,0-2
+2025-11-01 12:25:00+00:00,Aurora,Legacy,2,1,"['inferno', 'mirage']",0,1-1
+2025-11-01 12:25:00+00:00,Legacy,Aurora,3,1,"['nuke', 'train', 'dust2']",0,1-2
+2025-11-01 13:00:00+00:00,MINLATE,Nemesis,2,1,"['mirage', 'overpass']",0,1-1
+2025-11-01 14:00:00+00:00,BIG Academy,Reveal,2,2,"['inferno', 'dust2']",1,2-0
+2025-11-01 14:45:00+00:00,AaB,YinYang,2,1,"['overpass', 'ancient']",0,1-1
+2025-11-01 15:00:00+00:00,Nuclear TigeRES,FORZE Reload,2,1,"['train', 'nuke']",0,1-1
+2025-11-01 15:15:00+00:00,BC.Game,ECSTATIC,2,0,"['ancient', 'inferno']",0,0-2
+2025-11-01 15:30:00+00:00,ALLINNERS,500,2,0,"['inferno', 'nuke']",0,0-2
+2025-11-01 17:00:00+00:00,Prestige,MINLATE,2,0,"['inferno', 'dust2']",0,0-2
+2025-11-01 17:00:00+00:00,ProCamp,XPERION NXT,2,1,"['overpass', 'ancient']",0,1-1
+2025-11-01 18:00:00+00:00,BASEMENT BOYS,SPARTA,2,1,"['train', 'nuke']",0,1-1
+2025-11-01 18:30:00+00:00,Nemiga,Spirit Academy,2,1,"['train', 'dust2']",0,1-1
+2025-11-01 18:40:00+00:00,Nuclear TigeRES,ARCRED,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-01 19:00:00+00:00,premdesant,ALLINNERS,2,2,"['ancient', 'inferno']",1,2-0
+2025-11-01 21:00:00+00:00,Nemesis,Phantom,2,1,"['overpass', 'nuke']",0,1-1
+2025-11-01 21:30:00+00:00,M80,Marsborne,2,1,"['train', 'inferno']",0,1-1
+2025-11-01 22:00:00+00:00,AaB,Alliance,2,0,"['ancient', 'inferno']",0,0-2
+2025-11-01 22:00:00+00:00,BIG,Imperial,2,2,"['overpass', 'mirage']",1,2-0
+2025-11-02 09:00:00+00:00,Lazer Cats,Insilio,2,1,"['mirage', 'nuke']",0,1-1
+2025-11-02 09:30:00+00:00,AMKAL,NOVAQ,2,0,"['mirage', 'dust2']",0,0-2
+2025-11-02 10:55:00+00:00,Wicked,Arise,2,1,"['dust2', 'ancient']",0,1-1
+2025-11-02 12:00:00+00:00,K27,1win,2,1,"['train', 'dust2']",0,1-1
+2025-11-02 12:20:00+00:00,Nuclear TigeRES,Insilio,2,0,"['nuke', 'dust2']",0,0-2
+2025-11-02 14:00:00+00:00,Nemiga,FUT,2,2,"['dust2', 'mirage']",1,2-0
+2025-11-02 15:30:00+00:00,ARCRED,NOVAQ,2,0,"['mirage', 'dust2']",0,0-2
+2025-11-02 17:45:00+00:00,XPERION NXT,BIG Academy,2,1,"['overpass', 'mirage']",0,1-1
+2025-11-02 18:00:00+00:00,CPH Wolves,GenOne,2,2,"['nuke', 'dust2']",1,2-0
+2025-11-02 18:40:00+00:00,Nemiga,Venom,2,2,"['ancient', 'train']",1,2-0
+2025-11-03 02:00:00+00:00,Lynn Vision,FURIA,2,0,"['overpass', 'dust2']",0,0-2
+2025-11-03 02:00:00+00:00,TYLOO,Falcons,2,0,"['ancient', 'inferno']",0,0-2
+2025-11-03 04:30:00+00:00,MOUZ,FaZe,2,2,"['inferno', 'ancient']",1,2-0
+2025-11-03 04:30:00+00:00,Vitality,Virtus.pro,2,1,"['mirage', 'overpass']",0,1-1
+2025-11-03 07:00:00+00:00,HEROIC,The MongolZ,2,0,"['ancient', 'inferno']",0,0-2
+2025-11-03 09:00:00+00:00,1win,NOVAQ,2,2,"['dust2', 'mirage']",1,2-0
+2025-11-03 09:45:00+00:00,Astralis,Natus Vincere,2,1,"['inferno', 'mirage']",0,1-1
+2025-11-03 13:00:00+00:00,Prison Breakers,Galorys,2,0,"['ancient', 'overpass']",0,0-2
+2025-11-03 14:30:00+00:00,WOPA,Flame Sharks,2,0,"['ancient', 'train']",0,0-2
+2025-11-03 15:00:00+00:00,NOVAQ,premdesant,2,1,"['ancient', 'mirage']",0,1-1
+2025-11-03 15:00:00+00:00,Spirit Academy,33,2,1,"['ancient', 'nuke']",0,1-1
+2025-11-03 16:40:00+00:00,GameHunters,Vasco,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-03 18:00:00+00:00,Fire Flux,BASEMENT BOYS,2,1,"['ancient', 'train']",0,1-1
+2025-11-03 18:30:00+00:00,AaB,AMKAL,2,0,"['dust2', 'inferno']",0,0-2
+2025-11-03 18:30:00+00:00,Nuclear TigeRES,ALGO,2,2,"['nuke', 'ancient']",1,2-0
+2025-11-04 02:00:00+00:00,Lynn Vision,3DMAX,2,1,"['train', 'inferno']",0,1-1
+2025-11-04 04:30:00+00:00,FaZe,Virtus.pro,2,1,"['inferno', 'overpass']",0,1-1
+2025-11-04 05:25:00+00:00,Vitality,MOUZ,2,0,"['inferno', 'train']",0,0-2
+2025-11-04 07:25:00+00:00,HEROIC,Natus Vincere,2,2,"['inferno', 'ancient']",1,2-0
+2025-11-04 09:00:00+00:00,Oramond,FORZE Reload,2,1,"['ancient', 'train']",0,1-1
+2025-11-04 11:30:00+00:00,Wildcard Academy,Alliance,2,1,"['overpass', 'train']",0,1-1
+2025-11-04 12:00:00+00:00,K27,ARCRED,2,2,"['nuke', 'mirage']",1,2-0
+2025-11-04 12:30:00+00:00,NOVAQ,Oramond,2,0,"['mirage', 'ancient']",0,0-2
+2025-11-04 16:30:00+00:00,Fingers Crossed fe,confidence,2,0,"['mirage', 'nuke']",0,0-2
+2025-11-05 02:00:00+00:00,G2,Virtus.pro,2,1,"['dust2', 'overpass']",0,1-1
+2025-11-05 04:30:00+00:00,HEROIC,Spirit,2,0,"['ancient', 'dust2']",0,0-2
+2025-11-05 05:40:00+00:00,paiN,The MongolZ,2,0,"['inferno', 'ancient']",0,0-2
+2025-11-05 08:00:00+00:00,FURIA,MOUZ,2,0,"['train', 'inferno']",0,0-2
+2025-11-05 09:00:00+00:00,Phantom,NOVAQ,3,1,"['mirage', 'nuke', 'inferno']",0,1-2
+2025-11-05 10:00:00+00:00,BRUTE,GANK,2,0,"['inferno', 'dust2']",0,0-2
+2025-11-05 10:00:00+00:00,Last Bullet,BORING PLAYERS,2,2,"['inferno', 'ancient']",1,2-0
+2025-11-05 11:35:00+00:00,Spirit,The MongolZ,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-05 12:30:00+00:00,ARCRED,AMKAL,2,2,"['inferno', 'dust2']",1,2-0
+2025-11-05 12:45:00+00:00,FORZE Reload,ALLINNERS,2,2,"['dust2', 'ancient']",1,2-0
+2025-11-05 14:50:00+00:00,MASONIC,Wildcard Academy,2,0,"['train', 'mirage']",0,0-2
+2025-11-05 15:00:00+00:00,ECSTATIC,Sangal,2,1,"['ancient', 'nuke']",0,1-1
+2025-11-05 15:00:00+00:00,kONO,NOVAQ,2,0,"['dust2', 'nuke']",0,0-2
+2025-11-05 15:30:00+00:00,HyperSpirit,Nuclear TigeRES,2,2,"['nuke', 'ancient']",1,2-0
+2025-11-05 16:00:00+00:00,Nemesis Impact,BIG EQUIPA,2,2,"['dust2', 'inferno']",1,2-0
+2025-11-05 18:00:00+00:00,ECLOT,GUN5,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-05 18:30:00+00:00,FORZE Reload,DRGN,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-05 18:30:00+00:00,MINLATE,MOUZ NXT,2,0,"['dust2', 'mirage']",0,0-2
+2025-11-05 18:30:00+00:00,Nexus,NOVAQ,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-05 18:50:00+00:00,GenOne,BASEMENT BOYS,2,2,"['ancient', 'train']",1,2-0
+2025-11-05 18:50:00+00:00,K27,AaB,2,1,"['dust2', 'ancient']",0,1-1
+2025-11-06 01:15:00+00:00,Voca,Marsborne,2,0,"['ancient', 'overpass']",0,0-2
+2025-11-06 03:00:00+00:00,Fisher College,LAG,2,0,"['overpass', 'inferno']",0,0-2
+2025-11-06 09:00:00+00:00,ALLINNERS,Phantom,2,2,"['dust2', 'nuke']",1,2-0
+2025-11-06 09:00:00+00:00,K27,NOVAQ,2,1,"['dust2', 'nuke']",0,1-1
+2025-11-06 09:30:00+00:00,FengDa,EGG,2,2,"['ancient', 'mirage']",1,2-0
+2025-11-06 12:00:00+00:00,Spirit Academy,Sangal,2,1,"['mirage', 'overpass']",0,1-1
+2025-11-06 12:20:00+00:00,Galorys,Fake do Biru,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-06 13:00:00+00:00,Vasco,MIBR Academy,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-06 13:30:00+00:00,Fingers Crossed fe,amateurs,2,2,"['mirage', 'ancient']",1,2-0
+2025-11-06 13:30:00+00:00,Flame Sharks,UNiTY,2,1,"['overpass', 'ancient']",0,1-1
+2025-11-06 15:00:00+00:00,FORZE Reload,NOVAQ,3,1,"['ancient', 'dust2', 'nuke']",0,1-2
+2025-11-06 15:30:00+00:00,Zero Tenacity,Oramond,2,0,"['dust2', 'nuke']",0,0-2
+2025-11-06 16:10:00+00:00,Fake do Biru,ALZON,2,2,"['dust2', 'inferno']",1,2-0
+2025-11-06 18:00:00+00:00,HyperSpirit,K27,2,0,"['dust2', 'ancient']",0,0-2
+2025-11-06 18:00:00+00:00,JiJieHao,AMKAL,2,1,"['inferno', 'ancient']",0,1-1
+2025-11-06 18:25:00+00:00,Galorys,Fake do Biru,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-06 18:30:00+00:00,OLDBOYS,FORZE Reload,2,2,"['dust2', 'nuke']",1,2-0
+2025-11-06 19:45:00+00:00,33,QUAZAR,3,2,"['nuke', 'mirage', 'inferno']",1,2-1
+2025-11-06 22:20:00+00:00,Bounty Hunters,Gaimin Gladiators,2,2,"['ancient', 'overpass']",1,2-0
+2025-11-07 02:15:00+00:00,Fluxo,Bounty Hunters,2,2,"['train', 'nuke']",1,2-0
+2025-11-07 06:30:00+00:00,Astralis,Vitality,2,0,"['mirage', 'inferno']",0,0-2
+2025-11-07 07:00:00+00:00,BORING PLAYERS,UR,2,1,"['dust2', 'ancient']",0,1-1
+2025-11-07 09:00:00+00:00,HAVU,ARCRED,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-07 09:00:00+00:00,ex-Maestro,Wildcard Academy,2,0,"['ancient', 'train']",0,0-2
+2025-11-07 12:00:00+00:00,K27,Oramond,2,2,"['mirage', 'dust2']",1,2-0
+2025-11-07 12:00:00+00:00,Yawara,Keyd Stars,2,1,"['overpass', 'mirage']",0,1-1
+2025-11-07 12:10:00+00:00,AMKAL,GenOne,3,1,"['dust2', 'overpass', 'ancient']",0,1-2
+2025-11-07 13:30:00+00:00,BIG EQUIPA,NoKami,2,2,"['mirage', 'dust2']",1,2-0
+2025-11-07 15:30:00+00:00,Keyd Stars,RED Canids,2,2,"['mirage', 'nuke']",1,2-0
+2025-11-07 15:50:00+00:00,Eternal Fire,SPARTA,2,0,"['nuke', 'train']",0,0-2
+2025-11-07 16:30:00+00:00,33,9INE,2,1,"['ancient', 'dust2']",0,1-1
+2025-11-07 17:00:00+00:00,Fire Flux,Bushido Wildcats,2,2,"['mirage', 'train']",1,2-0
+2025-11-07 17:00:00+00:00,RUSTEC,DRGN,2,0,"['ancient', 'dust2']",0,0-2
+2025-11-07 19:00:00+00:00,MASONIC,Metizport,2,0,"['ancient', 'inferno']",0,0-2
+2025-11-07 22:05:00+00:00,Fuego,Sharks,2,1,"['inferno', 'nuke']",0,1-1
+2025-11-08 01:05:00+00:00,Sharks,9z,2,2,"['ancient', 'inferno']",1,2-0
+2025-11-08 06:30:00+00:00,MOUZ,Vitality,2,0,"['inferno', 'nuke']",0,0-2
+2025-11-08 07:00:00+00:00,Kaleido,Last Bullet,2,2,"['ancient', 'mirage']",1,2-0
+2025-11-08 09:00:00+00:00,AMKAL,ARCRED,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-08 09:00:00+00:00,FORZE Reload,NOVAQ,2,1,"['dust2', 'nuke']",0,1-1
+2025-11-08 09:00:00+00:00,megoshort,GANK,2,1,"['overpass', 'inferno']",0,1-1
+2025-11-08 10:50:00+00:00,FURIA,Falcons,2,2,"['mirage', 'inferno']",1,2-0
+2025-11-08 12:00:00+00:00,Arise,Nemesis SEA,2,1,"['overpass', 'mirage']",0,1-1
+2025-11-08 12:30:00+00:00,Betera,500,2,1,"['nuke', 'ancient']",0,1-1
+2025-11-08 13:00:00+00:00,Fuego,Crashers,2,2,"['dust2', 'inferno']",1,2-0
+2025-11-08 13:30:00+00:00,Fingers Crossed fe,Nemesis Impact,2,2,"['ancient', 'nuke']",1,2-0
+2025-11-08 15:25:00+00:00,Sharks,Gaimin Gladiators,2,1,"['inferno', 'train']",0,1-1
+2025-11-08 15:40:00+00:00,INFURITY,Nordix,2,2,"['ancient', 'inferno']",1,2-0
+2025-11-08 16:00:00+00:00,UNiTY,DRGN,2,1,"['dust2', 'ancient']",0,1-1
+2025-11-08 16:00:00+00:00,paiN Academy,LP,2,0,"['inferno', 'ancient']",0,0-2
+2025-11-08 17:00:00+00:00,Factor,Zealous,2,0,"['ancient', 'mirage']",0,0-2
+2025-11-08 17:10:00+00:00,Galorys,Keyd Stars,2,1,"['ancient', 'mirage']",0,1-1
+2025-11-08 18:00:00+00:00,Leo,SPARTA,2,1,"['train', 'nuke']",0,1-1
+2025-11-08 18:30:00+00:00,Nemiga,FAVBET,2,1,"['dust2', 'inferno']",0,1-1
+2025-11-08 19:15:00+00:00,EYEBALLERS,BetBoom,2,2,"['train', 'ancient']",1,2-0
+2025-11-08 19:20:00+00:00,Memeories,Reign Above,2,0,"['mirage', 'train']",0,0-2
+2025-11-08 19:30:00+00:00,Take Flyte,Reactor 9,2,0,"['mirage', 'overpass']",0,0-2
+2025-11-08 20:05:00+00:00,FlyQuest RED,Zealous,2,2,"['dust2', 'mirage']",1,2-0
+2025-11-08 21:20:00+00:00,Imperial,Sharks,2,0,"['nuke', 'inferno']",0,0-2
+2025-11-09 04:00:00+00:00,MOUZ,Falcons,2,0,"['mirage', 'ancient']",0,0-2
+2025-11-09 07:00:00+00:00,FengDa,BORING PLAYERS,2,1,"['nuke', 'inferno']",0,1-1
+2025-11-09 08:00:00+00:00,Vitality,FURIA,2,0,"['overpass', 'ancient']",0,0-2
+2025-11-09 09:00:00+00:00,FORZE Reload,ALLINNERS,2,1,"['dust2', 'ancient']",0,1-1
+2025-11-09 09:15:00+00:00,BIG,Mousquetaires,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-09 09:15:00+00:00,Mousquetaires,BIG,2,0,"['train', 'overpass']",0,0-2
+2025-11-09 10:00:00+00:00,Last Bullet,EGG,2,2,"['inferno', 'mirage']",1,2-0
+2025-11-09 11:00:00+00:00,Nemiga,Oramond,3,1,"['ancient', 'mirage', 'dust2']",0,1-2
+2025-11-09 11:30:00+00:00,BRUTE,GANK,2,1,"['dust2', 'inferno']",0,1-1
+2025-11-09 12:00:00+00:00,SPARTA,NOVAQ,2,0,"['dust2', 'mirage']",0,0-2
+2025-11-09 14:30:00+00:00,Wildcard Academy,YinYang,2,1,"['nuke', 'ancient']",0,1-1
+2025-11-09 15:00:00+00:00,Fire Flux,Flame Sharks,2,1,"['dust2', 'train']",0,1-1
+2025-11-09 15:00:00+00:00,Imperial,Galorys,2,1,"['overpass', 'train']",0,1-1
+2025-11-09 15:00:00+00:00,JiJieHao,GenOne,2,2,"['nuke', 'ancient']",1,2-0
+2025-11-09 16:10:00+00:00,ALLINNERS,Omega,2,2,"['nuke', 'mirage']",1,2-0
+2025-11-09 16:30:00+00:00,NIP Impact,Imperial Valkyries,3,1,"['dust2', 'mirage', 'inferno']",0,1-2
+2025-11-09 16:30:00+00:00,Nemesis Academy,JUANFLATRO,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-09 17:25:00+00:00,SAW,NRG,2,1,"['dust2', 'inferno']",0,1-1
+2025-11-09 17:30:00+00:00,Nuclear TigeRES,Oramond,2,0,"['ancient', 'mirage']",0,0-2
+2025-11-09 18:25:00+00:00,Fluxo,Sharks,2,1,"['train', 'inferno']",0,1-1
+2025-11-09 18:25:00+00:00,Sharks,Fluxo,2,0,"['mirage', 'overpass']",0,0-2
+2025-11-09 23:30:00+00:00,M80,NRG,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-09 23:30:00+00:00,NRG,M80,3,2,"['train', 'overpass', 'mirage']",1,2-1
+2025-11-10 09:00:00+00:00,GenOne,Nuclear TigeRES,2,0,"['inferno', 'ancient']",0,0-2
+2025-11-10 15:00:00+00:00,LP,KRÜ,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-10 18:00:00+00:00,500,FORZE Reload,2,2,"['overpass', 'nuke']",1,2-0
+2025-11-10 18:00:00+00:00,Ursa,DRGN,2,2,"['dust2', 'mirage']",1,2-0
+2025-11-10 21:00:00+00:00,GameHunters,Prison Breakers,2,0,"['dust2', 'ancient']",0,0-2
+2025-11-10 22:00:00+00:00,ShindeN,Sharks,2,1,"['ancient', 'inferno']",0,1-1
+2025-11-11 02:00:00+00:00,Zomblers,Mythic,2,1,"['dust2', 'nuke']",0,1-1
+2025-11-11 10:00:00+00:00,Ground Zero,SemperFi,2,0,"['mirage', 'ancient']",0,0-2
+2025-11-11 13:00:00+00:00,BRUTE,Wildcard Academy,2,1,"['mirage', 'nuke']",0,1-1
+2025-11-11 15:00:00+00:00,500,9BOOMPRO,3,2,"['nuke', 'ancient', 'dust2']",1,2-1
+2025-11-11 15:00:00+00:00,Betera,K27,2,1,"['train', 'ancient']",0,1-1
+2025-11-11 15:00:00+00:00,FORZE Reload,Betclic,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-11 18:00:00+00:00,33,Venom,2,0,"['nuke', 'ancient']",0,0-2
+2025-11-11 18:00:00+00:00,500,K27,2,0,"['ancient', 'dust2']",0,0-2
+2025-11-11 21:00:00+00:00,GameHunters,Fuego,2,0,"['inferno', 'overpass']",0,0-2
+2025-11-11 22:00:00+00:00,Bounty Hunters,ShindeN,2,2,"['dust2', 'mirage']",1,2-0
+2025-11-12 02:00:00+00:00,Mythic,Marsborne,2,0,"['overpass', 'inferno']",0,0-2
+2025-11-12 02:00:00+00:00,Passion UA,The MongolZ,2,2,"['nuke', 'inferno']",1,2-0
+2025-11-12 08:25:00+00:00,FURIA,paiN,2,1,"['mirage', 'nuke']",0,1-1
+2025-11-12 09:00:00+00:00,33,ARCRED,2,1,"['train', 'mirage']",0,1-1
+2025-11-12 09:00:00+00:00,Monte,CYBERSHOKE,2,2,"['train', 'mirage']",1,2-0
+2025-11-12 09:00:00+00:00,RUBY,JiJieHao,2,0,"['mirage', 'dust2']",0,0-2
+2025-11-12 11:50:00+00:00,TYLOO,Vitality,2,1,"['inferno', 'nuke']",0,1-1
+2025-11-12 12:00:00+00:00,500,Nuclear TigeRES,2,0,"['inferno', 'ancient']",0,0-2
+2025-11-12 12:30:00+00:00,SPARTA,Sangal,2,1,"['nuke', 'overpass']",0,1-1
+2025-11-12 15:00:00+00:00,CPH Wolves,ECLOT,2,2,"['ancient', 'nuke']",1,2-0
+2025-11-12 15:40:00+00:00,CYBERSHOKE,500,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-12 18:00:00+00:00,500,NOVAQ,2,1,"['ancient', 'nuke']",0,1-1
+2025-11-12 18:00:00+00:00,FAVBET,9BOOMPRO,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-12 18:00:00+00:00,Nemiga,Monte,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-12 18:05:00+00:00,AaB,Nexus,2,0,"['ancient', 'dust2']",0,0-2
+2025-11-12 18:30:00+00:00,OLDBOYS,Wildcard Academy,2,2,"['nuke', 'overpass']",1,2-0
+2025-11-12 19:00:00+00:00,Sharks,LP,2,1,"['inferno', 'mirage']",0,1-1
+2025-11-12 19:35:00+00:00,EYEBALLERS,Johnny Speeds,2,0,"['mirage', 'nuke']",0,0-2
+2025-11-12 22:00:00+00:00,Bounty Hunters,BESTIA,2,1,"['dust2', 'ancient']",0,1-1
+2025-11-12 22:00:00+00:00,Gaimin Gladiators,Galorys,2,2,"['ancient', 'dust2']",1,2-0
+2025-11-13 06:00:00+00:00,Rare Atom,Kaleido,2,2,"['mirage', 'ancient']",1,2-0
+2025-11-13 06:30:00+00:00,paiN,TYLOO,2,1,"['overpass', 'ancient']",0,1-1
+2025-11-13 10:00:00+00:00,SemperFi,Rooster,2,1,"['mirage', 'overpass']",0,1-1
+2025-11-13 10:00:00+00:00,Vitality,FURIA,2,1,"['inferno', 'overpass']",0,1-1
+2025-11-13 12:00:00+00:00,Monte,500,2,1,"['dust2', 'ancient']",0,1-1
+2025-11-13 12:00:00+00:00,Partizan,BASEMENT BOYS,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-13 14:00:00+00:00,Kaleido,Chinggis Warriors,2,0,"['ancient', 'inferno']",0,0-2
+2025-11-13 16:20:00+00:00,Atrix,Four Magic fe,2,1,"['nuke', 'overpass']",0,1-1
+2025-11-13 18:00:00+00:00,500,SPARTA,2,1,"['ancient', 'mirage']",0,1-1
+2025-11-13 20:00:00+00:00,Washington,Wasted Talent,2,2,"['train', 'ancient']",1,2-0
+2025-11-13 20:30:00+00:00,FURIA fe,MIBR fe,3,2,"['dust2', 'ancient', 'mirage']",1,2-1
+2025-11-13 22:00:00+00:00,BESTIA,Procyon,2,2,"['inferno', 'dust2']",1,2-0
+2025-11-13 22:00:00+00:00,Sharks,9z,2,2,"['ancient', 'overpass']",1,2-0
+2025-11-14 02:00:00+00:00,Voca,Rave,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-14 05:30:00+00:00,Lynn Vision,Last Bullet,2,2,"['dust2', 'inferno']",1,2-0
+2025-11-14 10:30:00+00:00,Vitality,Spirit,2,1,"['mirage', 'dust2']",0,1-1
+2025-11-14 12:00:00+00:00,Nuclear TigeRES,Betera,2,0,"['train', 'dust2']",0,0-2
+2025-11-14 15:00:00+00:00,Bushido Wildcats,GANK,2,0,"['train', 'overpass']",0,0-2
+2025-11-14 15:00:00+00:00,CPH Wolves,FAVBET,2,1,"['nuke', 'inferno']",0,1-1
+2025-11-14 15:00:00+00:00,GANK,Bushido Wildcats,3,0,"['nuke', 'inferno', 'dust2']",0,0-3
+2025-11-14 16:00:00+00:00,Sharks,Gaimin Gladiators,2,0,"['inferno', 'overpass']",0,0-2
+2025-11-14 18:00:00+00:00,33,SPARTA,2,0,"['ancient', 'mirage']",0,0-2
+2025-11-14 18:00:00+00:00,SINNERS,Venom,2,2,"['nuke', 'ancient']",1,2-0
+2025-11-14 18:20:00+00:00,JiJieHao,Oramond,2,0,"['mirage', 'ancient']",0,0-2
+2025-11-15 03:00:00+00:00,Gentle Mates,Rare Atom,2,0,"['inferno', 'mirage']",0,0-2
+2025-11-15 12:00:00+00:00,MANA,WildLotus,2,2,"['ancient', 'mirage']",1,2-0
+2025-11-15 12:00:00+00:00,RUBY,SPARTA,2,2,"['overpass', 'ancient']",1,2-0
+2025-11-15 13:00:00+00:00,BIG EQUIPA,Imperial Valkyries,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-15 13:00:00+00:00,Imperial Valkyries,BIG EQUIPA,3,2,"['ancient', 'mirage', 'inferno']",1,2-1
+2025-11-15 15:00:00+00:00,Leo,500,2,1,"['dust2', 'nuke']",0,1-1
+2025-11-15 17:00:00+00:00,Metizport,Alliance,2,0,"['ancient', 'inferno']",0,0-2
+2025-11-15 18:00:00+00:00,Monte,Venom,2,1,"['train', 'nuke']",0,1-1
+2025-11-15 19:40:00+00:00,Preasy Mix,Prestige,2,1,"['nuke', 'train']",0,1-1
+2025-11-16 01:30:00+00:00,Mythic,Outfit 49,2,2,"['dust2', 'inferno']",1,2-0
+2025-11-16 01:40:00+00:00,Mythic,Fisher College,2,2,"['inferno', 'mirage']",1,2-0
+2025-11-16 05:50:00+00:00,Lynn Vision,Rare Atom,2,1,"['train', 'inferno']",0,1-1
+2025-11-16 08:00:00+00:00,Animus Victoria,Timewaves,2,1,"['train', 'ancient']",0,1-1
+2025-11-16 08:00:00+00:00,FURIA,Falcons,2,2,"['mirage', 'nuke']",1,2-0
+2025-11-16 08:00:00+00:00,Falcons,FURIA,2,1,"['train', 'inferno']",0,1-1
+2025-11-16 15:00:00+00:00,Oramond,Betera,2,1,"['train', 'inferno']",0,1-1
+2025-11-16 15:00:00+00:00,Sangal,ARCRED,2,2,"['ancient', 'train']",1,2-0
+2025-11-16 18:00:00+00:00,JiJieHao,AaB,2,1,"['ancient', 'inferno']",0,1-1
+2025-11-16 20:20:00+00:00,Sharks,Keyd Stars,2,2,"['inferno', 'mirage']",1,2-0
+2025-11-16 22:00:00+00:00,Rave,Voca,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-17 08:00:00+00:00,boosters,Rooster,2,0,"['mirage', 'inferno']",0,0-2
+2025-11-17 09:00:00+00:00,HAVU,HyperSpirit,2,2,"['train', 'mirage']",1,2-0
+2025-11-17 12:00:00+00:00,CSDIILIT,SPARTA,2,0,"['train', 'ancient']",0,0-2
+2025-11-17 15:00:00+00:00,RUBY,500,2,0,"['nuke', 'dust2']",0,0-2
+2025-11-17 16:00:00+00:00,Preasy Mix,Prestige,2,1,"['ancient', 'train']",0,1-1
+2025-11-17 18:00:00+00:00,ECLOT,Sangal,2,2,"['inferno', 'overpass']",1,2-0
+2025-11-17 18:00:00+00:00,Eternal Fire,MANA,2,0,"['train', 'dust2']",0,0-2
+2025-11-17 18:00:00+00:00,Partizan,9BOOMPRO,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-17 19:30:00+00:00,Preasy Mix,XI,2,2,"['overpass', 'train']",1,2-0
+2025-11-18 12:00:00+00:00,HAVU,MANA,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-18 12:00:00+00:00,JiJieHao,K27,2,0,"['train', 'dust2']",0,0-2
+2025-11-18 15:00:00+00:00,Leo,Betera,2,2,"['train', 'dust2']",1,2-0
+2025-11-18 16:30:00+00:00,Preasy Mix,Prestige,2,2,"['nuke', 'train']",1,2-0
+2025-11-19 10:30:00+00:00,boosters,WannaNow,2,1,"['mirage', 'dust2']",0,1-1
+2025-11-19 12:00:00+00:00,500,ECLOT,2,2,"['ancient', 'mirage']",1,2-0
+2025-11-19 12:00:00+00:00,Eternal Fire,MANA,2,2,"['train', 'dust2']",1,2-0
+2025-11-19 14:00:00+00:00,Lynn Vision,Chinggis Warriors,2,2,"['dust2', 'inferno']",1,2-0
+2025-11-19 15:05:00+00:00,CPH Wolves,Partizan,2,1,"['mirage', 'inferno']",0,1-1
+2025-11-19 18:25:00+00:00,JiJieHao,Betera,2,1,"['inferno', 'ancient']",0,1-1
+2025-11-19 22:00:00+00:00,BESTIA,Gaimin Gladiators,2,1,"['ancient', 'dust2']",0,1-1
+2025-11-20 10:30:00+00:00,Rooster,boosters,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-20 11:30:00+00:00,QWENTRY,CSDIILIT,2,2,"['mirage', 'ancient']",1,2-0
+2025-11-20 12:00:00+00:00,AaB,Washington,2,1,"['inferno', 'nuke']",0,1-1
+2025-11-20 12:00:00+00:00,CYBERSHOKE,Oramond,2,1,"['dust2', 'nuke']",0,1-1
+2025-11-20 12:00:00+00:00,K27,BC.Game,2,2,"['mirage', 'dust2']",1,2-0
+2025-11-20 14:00:00+00:00,Lynn Vision,Rare Atom,2,0,"['ancient', 'inferno']",0,0-2
+2025-11-20 14:00:00+00:00,Rare Atom,Lynn Vision,3,0,"['overpass', 'train', 'dust2']",0,0-3
+2025-11-20 14:00:00+00:00,illwill,Strael Bora,2,2,"['dust2', 'nuke']",1,2-0
+2025-11-20 14:10:00+00:00,INFINITE,G2 Ares,2,0,"['overpass', 'ancient']",0,0-2
+2025-11-20 14:30:00+00:00,Leo,HAVU,2,1,"['train', 'overpass']",0,1-1
+2025-11-20 14:35:00+00:00,ASTRAL,Lazer Cats,2,2,"['inferno', 'nuke']",1,2-0
+2025-11-20 15:00:00+00:00,Zero Tenacity,Nuclear TigeRES,2,1,"['nuke', 'inferno']",0,1-1
+2025-11-20 15:30:00+00:00,CPH Wolves,500,2,1,"['ancient', 'inferno']",0,1-1
+2025-11-20 16:30:00+00:00,Haemus,Acend,2,0,"['inferno', 'dust2']",0,0-2
+2025-11-20 18:00:00+00:00,BetBoom,JiJieHao,2,1,"['ancient', 'dust2']",0,1-1
+2025-11-20 18:00:00+00:00,SINNERS,PARIVISION,3,0,"['mirage', 'inferno', 'overpass']",0,0-3
+2025-11-20 18:15:00+00:00,AM,ASTRAL,2,2,"['dust2', 'nuke']",1,2-0
+2025-11-20 18:30:00+00:00,Washington,Eternal Fire,2,1,"['overpass', 'dust2']",0,1-1
+2025-11-20 22:00:00+00:00,9z,Gaimin Gladiators,2,2,"['dust2', 'train']",1,2-0
+2025-11-20 22:00:00+00:00,Gaimin Gladiators,9z,3,3,"['overpass', 'inferno', 'ancient']",1,3-0
+2025-11-21 02:00:00+00:00,NRG,Rave,2,2,"['dust2', 'overpass']",1,2-0
+2025-11-21 09:00:00+00:00,CYBERSHOKE,EYEBALLERS,2,0,"['mirage', 'train']",0,0-2
+2025-11-21 09:00:00+00:00,ComeBack,MANA,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-21 09:00:00+00:00,Nemiga,NOVAQ,2,2,"['ancient', 'inferno']",1,2-0
+2025-11-21 11:40:00+00:00,Acend,BASEMENT BOYS,2,1,"['ancient', 'mirage']",0,1-1
+2025-11-21 11:40:00+00:00,CENTER,Nordix,2,2,"['ancient', 'overpass']",1,2-0
+2025-11-21 11:40:00+00:00,ENCE,WOPA,2,1,"['overpass', 'train']",0,1-1
+2025-11-21 11:40:00+00:00,FUT,UNiTY,2,1,"['train', 'ancient']",0,1-1
+2025-11-21 12:00:00+00:00,Leo,Fire Flux,2,2,"['ancient', 'dust2']",1,2-0
+2025-11-21 15:00:00+00:00,FAVBET,Eternal Fire,2,2,"['inferno', 'dust2']",1,2-0
+2025-11-21 15:00:00+00:00,Friendly Campers,Nexus,2,0,"['mirage', 'dust2']",0,0-2
+2025-11-21 15:30:00+00:00,777,INFURITY,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-21 17:00:00+00:00,illwill,Acend,2,1,"['overpass', 'dust2']",0,1-1
+2025-11-21 18:00:00+00:00,Venom,1win,2,0,"['train', 'dust2']",0,0-2
+2025-11-21 19:20:00+00:00,DRGN,K27,2,1,"['overpass', 'ancient']",0,1-1
+2025-11-21 20:50:00+00:00,GUN5,Endless Journey,2,1,"['ancient', 'dust2']",0,1-1
+2025-11-22 09:00:00+00:00,Leo,K27,2,2,"['nuke', 'ancient']",1,2-0
+2025-11-22 09:00:00+00:00,Nemiga,Oramond,3,1,"['train', 'dust2', 'mirage']",0,1-2
+2025-11-22 09:00:00+00:00,Washington,ENCE Academy,2,0,"['overpass', 'nuke']",0,0-2
+2025-11-22 09:30:00+00:00,GUN5,Sangal,2,1,"['nuke', 'inferno']",0,1-1
+2025-11-22 10:00:00+00:00,Inner Circle,FUT,2,0,"['nuke', 'mirage']",0,0-2
+2025-11-22 10:00:00+00:00,Passion UA,Nexus,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-22 12:00:00+00:00,Alliance,1win,3,1,"['overpass', 'ancient', 'dust2']",0,1-2
+2025-11-22 12:00:00+00:00,Sashi,Impulse GW,2,1,"['nuke', 'inferno']",0,1-1
+2025-11-22 12:55:00+00:00,K27,33,2,0,"['train', 'dust2']",0,0-2
+2025-11-22 13:30:00+00:00,Nexus,ENCE,2,0,"['ancient', 'dust2']",0,0-2
+2025-11-22 14:00:00+00:00,FUT,Tricked,2,2,"['nuke', 'train']",1,2-0
+2025-11-22 15:30:00+00:00,HAVU,ENCE Academy,2,2,"['dust2', 'mirage']",1,2-0
+2025-11-22 17:00:00+00:00,XPERION NXT,ProCamp,2,1,"['train', 'dust2']",0,1-1
+2025-11-22 18:00:00+00:00,33,JiJieHao,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-22 19:20:00+00:00,smuuttikusilkki,CSDIILIT,2,1,"['ancient', 'inferno']",0,1-1
+2025-11-23 09:00:00+00:00,Eternal Fire,CPH Wolves,2,0,"['nuke', 'train']",0,0-2
+2025-11-23 10:00:00+00:00,RUBY,1win,2,1,"['ancient', 'train']",0,1-1
+2025-11-23 11:00:00+00:00,EYEBALLERS,Leo,2,1,"['overpass', 'dust2']",0,1-1
+2025-11-23 11:00:00+00:00,Vantage,Underground,2,1,"['overpass', 'nuke']",0,1-1
+2025-11-23 13:00:00+00:00,Oramond,FAVBET,2,1,"['train', 'overpass']",0,1-1
+2025-11-23 14:00:00+00:00,AMKAL,Sashi,2,0,"['train', 'overpass']",0,0-2
+2025-11-23 14:00:00+00:00,Sashi,AMKAL,2,1,"['inferno', 'mirage']",0,1-1
+2025-11-23 15:00:00+00:00,500,AaB,2,1,"['nuke', 'inferno']",0,1-1
+2025-11-23 17:00:00+00:00,EYEBALLERS,BetBoom,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-23 18:30:00+00:00,Eternal Fire,Fire Flux,2,0,"['mirage', 'inferno']",0,0-2
+2025-11-23 19:00:00+00:00,Dusty Roses,Four Magic fe,2,1,"['mirage', 'nuke']",0,1-1
+2025-11-23 19:00:00+00:00,Four Magic fe,Dusty Roses,2,2,"['ancient', 'dust2']",1,2-0
+2025-11-24 08:00:00+00:00,Mindfreak,Ground Zero,2,1,"['mirage', 'inferno']",0,1-1
+2025-11-24 09:00:00+00:00,JiJieHao,SPARTA,3,1,"['mirage', 'dust2', 'train']",0,1-2
+2025-11-24 09:45:00+00:00,Ursa,GUN5,2,0,"['inferno', 'nuke']",0,0-2
+2025-11-24 12:15:00+00:00,NOVAQ,QWENTRY,2,2,"['train', 'mirage']",1,2-0
+2025-11-24 14:20:00+00:00,RUBY,Bushido Wildcats,2,1,"['train', 'dust2']",0,1-1
+2025-11-24 17:30:00+00:00,GANK,CYBERSHOKE,2,0,"['overpass', 'nuke']",0,0-2
+2025-11-24 18:00:00+00:00,Eternal Fire,Leo,2,1,"['train', 'inferno']",0,1-1
+2025-11-24 18:30:00+00:00,MOUZ NXT,Fire Flux,2,0,"['dust2', 'mirage']",0,0-2
+2025-11-24 19:15:00+00:00,Bushido Wildcats,GUN5,2,0,"['nuke', 'dust2']",0,0-2
+2025-11-25 08:00:00+00:00,FURY,LITE,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-25 08:15:00+00:00,Nemesis,INFINITE,2,1,"['mirage', 'dust2']",0,1-1
+2025-11-25 08:30:00+00:00,RUBY,Ursa,2,1,"['mirage', 'overpass']",0,1-1
+2025-11-25 11:30:00+00:00,Mousquetaires,megoshort,2,1,"['inferno', 'ancient']",0,1-1
+2025-11-25 12:40:00+00:00,WW,Nemesis,2,2,"['dust2', 'inferno']",1,2-0
+2025-11-25 12:45:00+00:00,GANK,BAKS,2,0,"['mirage', 'nuke']",0,0-2
+2025-11-25 16:05:00+00:00,Rare Atom,GamerLegion,2,0,"['overpass', 'inferno']",0,0-2
+2025-11-25 16:50:00+00:00,Bushido Wildcats,CYBERSHOKE,3,1,"['nuke', 'train', 'dust2']",0,1-2
+2025-11-25 16:55:00+00:00,BAKS,GUN5,2,0,"['ancient', 'mirage']",0,0-2
+2025-11-25 18:30:00+00:00,Lynn Vision,The Huns,2,0,"['dust2', 'ancient']",0,0-2
+2025-11-26 08:00:00+00:00,K27,GUN5,3,2,"['mirage', 'ancient', 'dust2']",1,2-1
+2025-11-26 09:00:00+00:00,AaB,AMKAL,3,1,"['overpass', 'inferno', 'mirage']",0,1-2
+2025-11-26 09:00:00+00:00,kONO,MANA,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-26 11:30:00+00:00,CYBERSHOKE,Sangal,2,1,"['nuke', 'overpass']",0,1-1
+2025-11-26 12:25:00+00:00,CPH Wolves,MOUZ NXT,2,1,"['train', 'ancient']",0,1-1
+2025-11-26 14:00:00+00:00,MASONIC,WOPA,2,1,"['ancient', 'overpass']",0,1-1
+2025-11-26 15:30:00+00:00,K27,CYBERSHOKE,2,1,"['nuke', 'dust2']",0,1-1
+2025-11-26 15:55:00+00:00,RED Canids,FaZe,2,1,"['inferno', 'mirage']",0,1-1
+2025-11-26 16:05:00+00:00,BASEMENT BOYS,ENCE Academy,2,1,"['mirage', 'nuke']",0,1-1
+2025-11-26 16:15:00+00:00,NRG,fnatic,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-26 19:20:00+00:00,Imperial,The Huns,2,2,"['mirage', 'nuke']",1,2-0
+2025-11-26 19:35:00+00:00,GamerLegion,PARIVISION,2,0,"['ancient', 'overpass']",0,0-2
+2025-11-27 07:00:00+00:00,Ground Zero,THUNDER dOWNUNDER,3,2,"['ancient', 'dust2', 'inferno']",1,2-1
+2025-11-27 07:00:00+00:00,THUNDER dOWNUNDER,Ground Zero,2,1,"['nuke', 'mirage']",0,1-1
+2025-11-27 09:00:00+00:00,AaB,MOUZ NXT,2,2,"['train', 'overpass']",1,2-0
+2025-11-27 11:30:00+00:00,Truck Drivers,WOPA,2,0,"['overpass', 'inferno']",0,0-2
+2025-11-27 14:00:00+00:00,Fluxo,FaZe,2,0,"['mirage', 'inferno']",0,0-2
+2025-11-27 19:15:00+00:00,Legacy,PARIVISION,3,1,"['dust2', 'inferno', 'ancient']",0,1-2
+2025-11-28 09:00:00+00:00,MANA,Mousquetaires,2,0,"['inferno', 'train']",0,0-2
+2025-11-28 11:30:00+00:00,NOVAQ,SPARTA,2,1,"['overpass', 'dust2']",0,1-1
+2025-11-28 12:00:00+00:00,ARCRED,HAVU,2,0,"['train', 'nuke']",0,0-2
+2025-11-28 13:30:00+00:00,MAJOR WINNERS,1win,2,0,"['dust2', 'inferno']",0,0-2
+2025-11-28 14:30:00+00:00,Nuclear TigeRES,CPH Wolves,2,1,"['mirage', 'train']",0,1-1
+2025-11-28 17:25:00+00:00,MIBR fe,Imperial Valkyries,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-28 18:00:00+00:00,SPARTA,Eternal Fire,2,1,"['mirage', 'dust2']",0,1-1
+2025-11-28 19:30:00+00:00,Misa,FORZE Reload,2,1,"['dust2', 'train']",0,1-1
+2025-11-29 08:00:00+00:00,HOTU,Yoru,2,2,"['nuke', 'dust2']",1,2-0
+2025-11-29 09:30:00+00:00,BRUTE,UNiTY,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-29 13:00:00+00:00,Alliance,Venom,3,1,"['dust2', 'nuke', 'ancient']",0,1-2
+2025-11-29 13:00:00+00:00,INFINITE,OG,2,1,"['inferno', 'dust2']",0,1-1
+2025-11-29 13:05:00+00:00,EYEBALLERS,ECSTATIC,2,1,"['nuke', 'ancient']",0,1-1
+2025-11-29 13:05:00+00:00,Inner Circle,AaB,2,1,"['nuke', 'overpass']",0,1-1
+2025-11-29 13:25:00+00:00,ECLOT,SINNERS,2,0,"['mirage', 'dust2']",0,0-2
+2025-11-29 13:45:00+00:00,BIG EQUIPA,Let Her Cook,2,2,"['nuke', 'ancient']",1,2-0
+2025-11-29 14:20:00+00:00,ALLINNERS,HOTU,2,1,"['dust2', 'overpass']",0,1-1
+2025-11-29 16:30:00+00:00,Flame Sharks,FORZE Reload,2,0,"['nuke', 'ancient']",0,0-2
+2025-11-29 17:00:00+00:00,Inner Circle,Sashi,2,1,"['ancient', 'nuke']",0,1-1
+2025-11-29 17:30:00+00:00,OG,Venom,2,1,"['dust2', 'nuke']",0,1-1
+2025-11-29 20:30:00+00:00,1win,FORZE Reload,2,1,"['mirage', 'ancient']",0,1-1
+2025-11-30 00:55:00+00:00,Underground,Rooster,2,1,"['inferno', 'mirage']",0,1-1
+2025-11-30 04:30:00+00:00,Mindfreak,Underground,2,2,"['mirage', 'overpass']",1,2-0
+2025-11-30 09:00:00+00:00,QWENTRY,NOVAQ,2,0,"['mirage', 'dust2']",0,0-2
+2025-11-30 09:20:00+00:00,Inner Circle,FUT,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-30 09:20:00+00:00,Monte,OG,2,1,"['mirage', 'inferno']",0,1-1
+2025-11-30 11:30:00+00:00,ALLINNERS,Omega,2,1,"['dust2', 'mirage']",0,1-1
+2025-11-30 11:30:00+00:00,MANA,BIG Academy,2,1,"['inferno', 'overpass']",0,1-1
+2025-11-30 13:50:00+00:00,FUT,Monte,2,1,"['dust2', 'nuke']",0,1-1
+2025-11-30 14:15:00+00:00,MIBR fe,BIG EQUIPA,2,1,"['nuke', 'inferno']",0,1-1
+2025-11-30 14:30:00+00:00,FORZE Reload,kONO,2,2,"['dust2', 'nuke']",1,2-0
+2025-11-30 15:00:00+00:00,ARCRED,HAVU,2,1,"['train', 'nuke']",0,1-1
+2025-12-01 09:00:00+00:00,MANA,Mousquetaires,2,2,"['inferno', 'train']",1,2-0
+2025-12-01 09:00:00+00:00,SPARTA,Betera,2,1,"['dust2', 'ancient']",0,1-1
+2025-12-01 15:00:00+00:00,Fire Flux,Nuclear TigeRES,2,0,"['ancient', 'inferno']",0,0-2
+2025-12-01 16:20:00+00:00,Aurora,Astralis,2,1,"['mirage', 'nuke']",0,1-1
+2025-12-01 17:20:00+00:00,Imperial,M80,2,2,"['train', 'mirage']",1,2-0
+2025-12-01 19:55:00+00:00,TYLOO,Liquid,2,1,"['inferno', 'ancient']",0,1-1
+2025-12-01 20:40:00+00:00,B8,3DMAX,2,1,"['dust2', 'train']",0,1-1
+2025-12-02 01:10:00+00:00,Rave,Akimbo,2,1,"['mirage', 'nuke']",0,1-1
+2025-12-02 09:00:00+00:00,500,Sangal,2,1,"['mirage', 'overpass']",0,1-1
+2025-12-02 09:00:00+00:00,Oramond,Eternal Fire,2,1,"['nuke', 'inferno']",0,1-1
+2025-12-02 09:00:00+00:00,Young Ninjas,MANA,2,1,"['dust2', 'mirage']",0,1-1
+2025-12-02 14:00:00+00:00,Passion UA,M80,2,1,"['train', 'mirage']",0,1-1
+2025-12-02 15:00:00+00:00,Johnny Speeds,SPARTA,2,1,"['mirage', 'train']",0,1-1
+2025-12-03 01:00:00+00:00,LAG,Outfit 49,2,0,"['dust2', 'ancient']",0,0-2
+2025-12-03 02:45:00+00:00,Wanted Goons,regain,2,0,"['mirage', 'inferno']",0,0-2
+2025-12-03 09:00:00+00:00,FORZE Reload,Partizan,2,1,"['mirage', 'dust2']",0,1-1
+2025-12-03 09:00:00+00:00,SPARTA,ARCRED,2,0,"['ancient', 'mirage']",0,0-2
+2025-12-03 12:00:00+00:00,Alliance,RUBY,2,1,"['train', 'dust2']",0,1-1
+2025-12-03 14:30:00+00:00,SPARTA,500,2,1,"['overpass', 'ancient']",0,1-1
+2025-12-03 15:00:00+00:00,MOUZ NXT,BASEMENT BOYS,2,2,"['dust2', 'nuke']",1,2-0
+2025-12-03 15:00:00+00:00,PCIFIC,GANK,2,0,"['overpass', 'inferno']",0,0-2
+2025-12-03 16:10:00+00:00,ECLOT,Betera,2,0,"['ancient', 'dust2']",0,0-2
+2025-12-03 18:40:00+00:00,CPH Wolves,RUBY,2,0,"['train', 'nuke']",0,0-2
+2025-12-03 19:10:00+00:00,ATRIVM,MyHUD,2,1,"['overpass', 'ancient']",0,1-1
+2025-12-04 14:10:00+00:00,megoshort,Kappa Bar,2,2,"['inferno', 'mirage']",1,2-0
+2025-12-04 15:00:00+00:00,Nexus,Eternal Fire,2,0,"['dust2', 'inferno']",0,0-2
+2025-12-04 15:15:00+00:00,FORZE Reload,Johnny Speeds,2,1,"['mirage', 'overpass']",0,1-1
+2025-12-04 18:25:00+00:00,500,BASEMENT BOYS,2,1,"['ancient', 'dust2']",0,1-1
+2025-12-04 19:00:00+00:00,FOLHA AMARELA,Four Magic,2,2,"['dust2', 'train']",1,2-0
+2025-12-04 22:30:00+00:00,Crashers,LP,2,0,"['dust2', 'inferno']",0,0-2
+2025-12-05 02:20:00+00:00,Lotus fe,Ghost,2,1,"['ancient', 'overpass']",0,1-1
+2025-12-05 09:00:00+00:00,EYEBALLERS,Nuclear TigeRES,2,1,"['train', 'inferno']",0,1-1
+2025-12-05 15:05:00+00:00,Venom,Oramond,2,0,"['dust2', 'mirage']",0,0-2
+2025-12-05 16:15:00+00:00,MOUZ,Spirit,2,0,"['overpass', 'mirage']",0,0-2
+2025-12-05 18:00:00+00:00,SAW,NOVAQ,3,2,"['train', 'dust2', 'inferno']",1,2-1
+2025-12-05 18:00:00+00:00,Soul's Heart,megoshort,2,0,"['inferno', 'mirage']",0,0-2
+2025-12-05 18:05:00+00:00,3DMAX,PARIVISION,3,2,"['ancient', 'inferno', 'dust2']",1,2-1
+2025-12-06 01:00:00+00:00,LITE,Mindfreak,2,1,"['overpass', 'train']",0,1-1
+2025-12-06 04:30:00+00:00,THUNDER dOWNUNDER,Mindfreak,2,2,"['mirage', 'dust2']",1,2-0
+2025-12-06 09:00:00+00:00,9INE,CYBERSHOKE,2,0,"['nuke', 'ancient']",0,0-2
+2025-12-06 09:00:00+00:00,Nexus,FORZE Reload,2,1,"['ancient', 'dust2']",0,1-1
+2025-12-06 10:00:00+00:00,WW,GUN5,3,1,"['inferno', 'nuke', 'dust2']",0,1-2
+2025-12-06 11:00:00+00:00,Soul's Heart,Kappa Bar,2,2,"['mirage', 'ancient']",1,2-0
+2025-12-06 12:15:00+00:00,VP.Prodigy,FORZE Reload,2,1,"['ancient', 'nuke']",0,1-1
+2025-12-06 12:30:00+00:00,ECLOT,BetBoom,2,1,"['mirage', 'nuke']",0,1-1
+2025-12-06 13:20:00+00:00,Honvéd,Sentinels,2,2,"['mirage', 'dust2']",1,2-0
+2025-12-06 15:00:00+00:00,8Sins,Washington,2,0,"['inferno', 'train']",0,0-2
+2025-12-06 15:00:00+00:00,Washington,8Sins,2,1,"['dust2', 'overpass']",0,1-1
+2025-12-06 16:00:00+00:00,megoshort,Soul's Heart,2,2,"['dust2', 'ancient']",1,2-0
+2025-12-06 16:15:00+00:00,500,ECSTATIC,2,0,"['ancient', 'inferno']",0,0-2
+2025-12-06 16:35:00+00:00,MOUZ,Falcons,2,1,"['nuke', 'mirage']",0,1-1
+2025-12-07 01:00:00+00:00,Animus Victoria,FURY,2,1,"['ancient', 'train']",0,1-1
+2025-12-07 04:30:00+00:00,FURY,Ground Zero,2,1,"['dust2', 'inferno']",0,1-1
+2025-12-07 08:00:00+00:00,K27,GUN5,2,2,"['ancient', 'dust2']",1,2-0
+2025-12-07 09:00:00+00:00,500,Johnny Speeds,2,0,"['dust2', 'overpass']",0,0-2
+2025-12-07 09:00:00+00:00,Exilium,HAVENs,2,1,"['ancient', 'dust2']",0,1-1
+2025-12-07 09:00:00+00:00,Nemiga,Betera,2,0,"['ancient', 'train']",0,0-2
+2025-12-07 10:00:00+00:00,RUSTEC,HOLLYWOOD,2,1,"['ancient', 'dust2']",0,1-1
+2025-12-07 11:30:00+00:00,EYEBALLERS,Sangal,2,1,"['inferno', 'mirage']",0,1-1
+2025-12-07 12:00:00+00:00,500,Johnny Speeds,2,1,"['dust2', 'overpass']",0,1-1
+2025-12-07 12:00:00+00:00,PSYCHOACTIVE,Diamant,2,2,"['ancient', 'dust2']",1,2-0
+2025-12-07 12:00:00+00:00,WW,GUN5,2,0,"['ancient', 'nuke']",0,0-2
+2025-12-07 12:40:00+00:00,OlyBet,ASTRAL,3,2,"['ancient', 'dust2', 'nuke']",1,2-1
+2025-12-07 14:20:00+00:00,MANA,PSYCHOACTIVE,2,2,"['dust2', 'ancient']",1,2-0
+2025-12-07 15:00:00+00:00,ECSTATIC,CYBERSHOKE,2,1,"['ancient', 'mirage']",0,1-1
+2025-12-07 15:35:00+00:00,Alliance,SPARTA,2,1,"['train', 'nuke']",0,1-1
+2025-12-07 16:00:00+00:00,OlyBet,HAVENs,3,2,"['dust2', 'inferno', 'mirage']",1,2-1
+2025-12-07 18:50:00+00:00,CYBERSHOKE,Oramond,2,2,"['dust2', 'nuke']",1,2-0
+2025-12-07 19:00:00+00:00,G2,Falcons,2,1,"['dust2', 'ancient']",0,1-1
+2025-12-08 01:10:00+00:00,regain,Ghost,2,2,"['inferno', 'ancient']",1,2-0
+2025-12-08 11:00:00+00:00,Nemiga,EPG Family,3,1,"['dust2', 'ancient', 'overpass']",0,1-2
+2025-12-08 11:00:00+00:00,Ursa,ALLINNERS,2,0,"['mirage', 'dust2']",0,0-2
+2025-12-08 12:00:00+00:00,ARCRED,NOVAQ,2,1,"['overpass', 'ancient']",0,1-1
+2025-12-08 14:45:00+00:00,QWENTRY,NOVAQ,2,2,"['dust2', 'overpass']",1,2-0
+2025-12-08 15:00:00+00:00,FORZE Reload,Nemiga,2,2,"['ancient', 'train']",1,2-0
+2025-12-08 18:00:00+00:00,Nuclear TigeRES,Betera,2,1,"['mirage', 'dust2']",0,1-1
+2025-12-08 18:15:00+00:00,RUBY,Sashi,2,1,"['nuke', 'ancient']",0,1-1
+2025-12-09 09:00:00+00:00,VP.Prodigy,Johnny Speeds,2,0,"['dust2', 'overpass']",0,0-2
+2025-12-09 11:00:00+00:00,ALLINNERS,EPG Family,3,1,"['dust2', 'ancient', 'overpass']",0,1-2
+2025-12-09 12:00:00+00:00,ECSTATIC,FUT,2,0,"['ancient', 'mirage']",0,0-2
+2025-12-09 15:00:00+00:00,Fire Flux,FORZE Reload,2,1,"['overpass', 'dust2']",0,1-1
+2025-12-09 15:00:00+00:00,ex-Betera,SPARTA,2,2,"['train', 'overpass']",1,2-0
+2025-12-09 17:20:00+00:00,Oxuji,QWENTRY,2,2,"['mirage', 'train']",1,2-0
+2025-12-10 03:00:00+00:00,Straight2Killin,Ghost,2,2,"['overpass', 'dust2']",1,2-0
+2025-12-10 09:00:00+00:00,EYEBALLERS,ex-Betera,2,2,"['train', 'ancient']",1,2-0
+2025-12-10 09:00:00+00:00,ex-Betera,EYEBALLERS,2,1,"['inferno', 'mirage']",0,1-1
+2025-12-10 12:00:00+00:00,ECLOT,Johnny Speeds,2,0,"['mirage', 'overpass']",0,0-2
+2025-12-10 15:00:00+00:00,RUBY,Eternal Fire,2,2,"['mirage', 'dust2']",1,2-0
+2025-12-10 15:05:00+00:00,500,Sashi,2,1,"['ancient', 'nuke']",0,1-1
+2025-12-10 18:00:00+00:00,SPARTA,FORZE Reload,2,1,"['nuke', 'ancient']",0,1-1
+2025-12-11 02:00:00+00:00,Wanted Goons,Outfit 49,2,1,"['overpass', 'ancient']",0,1-1
+2025-12-11 12:00:00+00:00,Nuclear TigeRES,NOVAQ,2,1,"['ancient', 'dust2']",0,1-1
+2025-12-11 12:00:00+00:00,Oramond,ECSTATIC,2,1,"['ancient', 'train']",0,1-1
+2025-12-11 15:15:00+00:00,CPH Wolves,MOUZ NXT,2,2,"['ancient', 'overpass']",1,2-0
+2025-12-12 01:10:00+00:00,LAG,InControl,2,1,"['train', 'nuke']",0,1-1
+2025-12-12 01:10:00+00:00,Pulse,Outfit 49,2,2,"['inferno', 'ancient']",1,2-0
+2025-12-12 07:00:00+00:00,HOTU,Omega,2,2,"['ancient', 'mirage']",1,2-0
+2025-12-12 09:00:00+00:00,9INE,SPARTA,2,2,"['nuke', 'dust2']",1,2-0
+2025-12-12 10:50:00+00:00,ALLINNERS,NOVAQ,2,0,"['overpass', 'mirage']",0,0-2
+2025-12-12 12:00:00+00:00,FORZE Reload,SPARTA,2,0,"['nuke', 'train']",0,0-2
+2025-12-12 12:00:00+00:00,OG,500,2,0,"['mirage', 'dust2']",0,0-2
+2025-12-12 15:15:00+00:00,BIG,Sangal,2,1,"['overpass', 'mirage']",0,1-1
+2025-12-12 18:25:00+00:00,Johnny Speeds,BetBoom,2,0,"['mirage', 'train']",0,0-2
+2025-12-12 19:00:00+00:00,FURIA,Natus Vincere,2,0,"['train', 'mirage']",0,0-2
+2025-12-13 01:40:00+00:00,Take Flyte,Straight2Killin,2,1,"['ancient', 'mirage']",0,1-1
+2025-12-13 03:40:00+00:00,THUNDER dOWNUNDER,Mindfreak,2,1,"['inferno', 'dust2']",0,1-1
+2025-12-13 07:00:00+00:00,HOTU,NOVAQ,2,2,"['nuke', 'dust2']",1,2-0
+2025-12-13 09:05:00+00:00,Omega,ALLINNERS,3,2,"['dust2', 'ancient', 'mirage']",1,2-1
+2025-12-13 14:30:00+00:00,eLITenergy,Mousquetaires,2,2,"['overpass', 'inferno']",1,2-0
+2025-12-13 18:00:00+00:00,BIG,Oramond,2,2,"['train', 'mirage']",1,2-0
+2025-12-13 20:00:00+00:00,FaZe,Natus Vincere,2,1,"['inferno', 'ancient']",0,1-1
+2025-12-14 07:00:00+00:00,Omega,NOVAQ,2,2,"['dust2', 'overpass']",1,2-0
+2025-12-14 09:30:00+00:00,WeWillWin,Galaxy,2,1,"['ancient', 'mirage']",0,1-1
+2025-12-14 10:20:00+00:00,HOTU,Omega,2,1,"['dust2', 'mirage']",0,1-1
+2025-12-14 11:00:00+00:00,ex-Betera,500,2,1,"['dust2', 'mirage']",0,1-1
+2025-12-14 14:20:00+00:00,9INE,BIG,2,0,"['dust2', 'overpass']",0,0-2
+2025-12-14 15:15:00+00:00,TNT,eLITenergy,2,0,"['nuke', 'overpass']",0,0-2
+2025-12-14 17:00:00+00:00,FaZe,Vitality,2,0,"['overpass', 'dust2']",0,0-2
+2025-12-14 17:00:00+00:00,Vitality,FaZe,2,1,"['inferno', 'nuke']",0,1-1
+2025-12-14 18:00:00+00:00,ex-Betera,BIG,2,0,"['train', 'overpass']",0,0-2
+2025-12-15 01:15:00+00:00,Rave,Pulse,2,1,"['ancient', 'dust2']",0,1-1
+2025-12-15 09:00:00+00:00,CYBERSHOKE,Nuclear TigeRES,2,2,"['nuke', 'ancient']",1,2-0
+2025-12-16 09:00:00+00:00,NAVI Junior,ex-GANK,2,0,"['ancient', 'dust2']",0,0-2
+2025-12-16 11:30:00+00:00,Leo,ALGO,2,0,"['train', 'nuke']",0,0-2
+2025-12-17 09:00:00+00:00,SPARTA,ARCRED,2,1,"['ancient', 'mirage']",0,1-1
+2025-12-17 11:30:00+00:00,Leo,NAVI Junior,2,2,"['inferno', 'dust2']",1,2-0
+2025-12-17 12:55:00+00:00,EYEBALLERS,Oramond,2,0,"['dust2', 'mirage']",0,0-2
+2025-12-17 15:35:00+00:00,Nexus,SINQU,2,2,"['inferno', 'mirage']",1,2-0
+2025-12-17 16:00:00+00:00,CYBERSHOKE,Fire Flux,2,0,"['train', 'ancient']",0,0-2
+2025-12-17 17:45:00+00:00,aimclub,G2 Ares,2,0,"['inferno', 'ancient']",0,0-2
+2025-12-17 18:35:00+00:00,The Huns,HyperSpirit,2,2,"['dust2', 'mirage']",1,2-0
+2025-12-17 19:20:00+00:00,magic,Johnny Speeds,2,1,"['mirage', 'overpass']",0,1-1
+2025-12-18 09:00:00+00:00,Tricked,Wildcard Academy,2,0,"['train', 'ancient']",0,0-2
+2025-12-18 10:00:00+00:00,fnatic,G2 Ares,2,1,"['inferno', 'dust2']",0,1-1
+2025-12-18 12:00:00+00:00,ex-GANK,ALGO,2,1,"['train', 'dust2']",0,1-1
+2025-12-18 12:00:00+00:00,magic,ARCRED,2,2,"['mirage', 'ancient']",1,2-0
+2025-12-18 13:00:00+00:00,BESTIA,Lazer Cats,2,2,"['dust2', 'nuke']",1,2-0
+2025-12-18 13:00:00+00:00,Venom,MOUZ NXT,2,2,"['ancient', 'mirage']",1,2-0
+2025-12-18 13:30:00+00:00,9INE,Nexus,2,2,"['inferno', 'dust2']",1,2-0
+2025-12-18 14:30:00+00:00,Inner Circle,illwill,2,0,"['nuke', 'mirage']",0,0-2
+2025-12-18 15:00:00+00:00,magic,Oramond,2,0,"['train', 'mirage']",0,0-2
+2025-12-18 17:50:00+00:00,Nexus,Lazer Cats,2,1,"['inferno', 'ancient']",0,1-1
+2025-12-18 19:00:00+00:00,Inner Circle,MOUZ NXT,2,1,"['overpass', 'ancient']",0,1-1
+2025-12-19 11:00:00+00:00,9INE,BESTIA,2,0,"['nuke', 'dust2']",0,0-2
+2025-12-19 11:20:00+00:00,SAW,EXSAD,3,2,"['train', 'ancient', 'nuke']",1,2-1
+2025-12-19 11:30:00+00:00,Tricked,Leo,2,1,"['train', 'ancient']",0,1-1
+2025-12-19 14:00:00+00:00,ENCE,Lazer Cats,2,0,"['ancient', 'inferno']",0,0-2
+2025-12-19 14:00:00+00:00,EXSAD,CALAOSCORNOS,2,2,"['ancient', 'nuke']",1,2-0
+2025-12-19 14:15:00+00:00,fnatic,MOUZ NXT,2,1,"['train', 'dust2']",0,1-1
+2025-12-19 17:35:00+00:00,CYBERSHOKE,Friendly Campers,2,1,"['ancient', 'nuke']",0,1-1
+2025-12-19 19:00:00+00:00,Venom,9INE,2,1,"['ancient', 'overpass']",0,1-1
+2025-12-20 04:20:00+00:00,Lynn Vision,JiJieHao,2,0,"['dust2', 'ancient']",0,0-2
+2025-12-20 08:00:00+00:00,Change The Game,Rooster,2,1,"['inferno', 'overpass']",0,1-1
+2025-12-20 11:30:00+00:00,ALGO,Wildcard Academy,2,0,"['mirage', 'dust2']",0,0-2
+2025-12-20 11:30:00+00:00,Flame Hard,Impulse GW,2,0,"['nuke', 'dust2']",0,0-2
+2025-12-20 12:00:00+00:00,fnatic,illwill,2,1,"['train', 'mirage']",0,1-1
+2025-12-20 13:30:00+00:00,FORZE Reload,CYBERSHOKE Prospects,2,1,"['ancient', 'mirage']",0,1-1
+2025-12-20 14:30:00+00:00,Impulse GW,Rebels,2,1,"['inferno', 'nuke']",0,1-1
+2025-12-20 16:20:00+00:00,BESTIA,CYBERSHOKE,2,0,"['mirage', 'dust2']",0,0-2
+2025-12-20 16:20:00+00:00,fnatic,Friendly Campers,2,1,"['ancient', 'mirage']",0,1-1
+2025-12-20 16:30:00+00:00,WATERMELON,33,2,1,"['train', 'nuke']",0,1-1
+2025-12-20 17:10:00+00:00,FOLHA AMARELA,Keyd Stars,2,1,"['ancient', 'dust2']",0,1-1
+2025-12-20 19:00:00+00:00,DOM TOWAROWY,TNC,2,1,"['mirage', 'ancient']",0,1-1
+2025-12-20 19:20:00+00:00,USA,Underground,2,1,"['mirage', 'ancient']",0,1-1
+2025-12-20 23:10:00+00:00,GameHunters,Fuego,2,1,"['nuke', 'inferno']",0,1-1
+2025-12-21 06:30:00+00:00,Change The Game,Chinggis Warriors,2,1,"['mirage', 'ancient']",0,1-1
+2025-12-21 08:15:00+00:00,Oxuji,WHITEBIRD,2,0,"['ancient', 'dust2']",0,0-2
+2025-12-21 09:00:00+00:00,ALGO,Tricked,2,1,"['nuke', 'overpass']",0,1-1
+2025-12-21 09:00:00+00:00,Preasy Mix,WOPA,2,1,"['overpass', 'train']",0,1-1
+2025-12-21 09:10:00+00:00,Phantom,MINLATE,2,2,"['overpass', 'ancient']",1,2-0
+2025-12-21 09:55:00+00:00,Chinggis Warriors,JiJieHao,2,1,"['ancient', 'dust2']",0,1-1
+2025-12-21 11:10:00+00:00,Misa,Bushido Wildcats,2,1,"['mirage', 'dust2']",0,1-1
+2025-12-21 12:35:00+00:00,Peekaboo,ex-Nemesis Impact,2,1,"['ancient', 'inferno']",0,1-1
+2025-12-21 13:00:00+00:00,K27,WHITEBIRD,3,3,"['mirage', 'ancient', 'dust2']",1,3-0
+2025-12-21 13:30:00+00:00,AaB,FORZE Reload,2,1,"['ancient', 'train']",0,1-1
+2025-12-21 14:00:00+00:00,los kogutos,MINLATE,2,1,"['ancient', 'inferno']",0,1-1
+2025-12-21 15:00:00+00:00,Overpeek,Peekaboo,2,1,"['ancient', 'mirage']",0,1-1
+2025-12-21 23:10:00+00:00,9z,ShindeN,2,2,"['ancient', 'nuke']",1,2-0
+2025-12-22 09:00:00+00:00,Wildcard Academy,Tricked,3,1,"['train', 'ancient', 'overpass']",0,1-2
+2025-12-22 11:30:00+00:00,megoshort,MANA,2,1,"['train', 'mirage']",0,1-1
+2025-12-22 12:00:00+00:00,SPARTA,33,2,0,"['nuke', 'train']",0,0-2
+2025-12-22 15:10:00+00:00,Phantom,GenOne,2,0,"['train', 'overpass']",0,0-2
+2025-12-23 09:00:00+00:00,XI,WOPA,2,1,"['train', 'overpass']",0,1-1
+2025-12-23 12:00:00+00:00,GenOne,33,2,1,"['inferno', 'train']",0,1-1
+2025-12-23 12:25:00+00:00,Preasy Mix,Prestige,2,1,"['inferno', 'mirage']",0,1-1
+2025-12-23 15:20:00+00:00,FORZE Reload,Nemesis,2,0,"['mirage', 'overpass']",0,0-2
+2025-12-27 12:00:00+00:00,CSDIILIT,MANA,2,1,"['inferno', 'mirage']",0,1-1
+2025-12-27 14:50:00+00:00,Morningstar,FengDa,2,2,"['ancient', 'mirage']",1,2-0
+2025-12-27 15:20:00+00:00,Team Buster,Team Shadowkek,2,2,"['nuke', 'mirage']",1,2-0
+2025-12-28 07:00:00+00:00,FengDa,Last Bullet,2,2,"['ancient', 'inferno']",1,2-0
+2025-12-28 08:00:00+00:00,Minsk House,Concept Cult,2,2,"['train', 'inferno']",1,2-0
+2025-12-28 08:40:00+00:00,ZUFE,BUT,2,2,"['dust2', 'nuke']",1,2-0
+2025-12-28 09:30:00+00:00,Team Buster,Team CS2NEWS,2,0,"['inferno', 'dust2']",0,0-2
+2025-12-28 10:55:00+00:00,Just Swing,Shika,2,1,"['inferno', 'ancient']",0,1-1
+2025-12-28 15:30:00+00:00,Team CyberDynamo,Team CS2NEWS,3,2,"['train', 'dust2', 'nuke']",1,2-1
+2025-12-29 07:00:00+00:00,Rare Atom,Morningstar,2,0,"['inferno', 'ancient']",0,0-2
+2025-12-29 11:30:00+00:00,FengDa,Just Swing,2,2,"['ancient', 'nuke']",1,2-0
+2025-12-30 09:00:00+00:00,Morningstar,Rare Atom,2,0,"['mirage', 'dust2']",0,0-2
+2025-12-30 09:00:00+00:00,Rare Atom,Morningstar,2,1,"['inferno', 'ancient']",0,1-1
+2025-12-30 09:00:00+00:00,megoshort,FUT Academy,2,2,"['overpass', 'ancient']",1,2-0
+2025-12-30 14:00:00+00:00,FOKUS,ex-GANK,2,2,"['train', 'inferno']",1,2-0
+2025-12-30 17:30:00+00:00,Prestige,NAVI Junior,2,1,"['ancient', 'mirage']",0,1-1
+2026-01-03 09:00:00+00:00,ALLINNERS,NOVAQ,2,1,"['dust2', 'mirage']",0,1-1
+2026-01-03 10:40:00+00:00,DEPO,Winners,2,2,"['train', 'dust2']",1,2-0
+2026-01-03 15:30:00+00:00,NOVAQ,HOTU,2,1,"['overpass', 'dust2']",0,1-1
+2026-01-03 15:45:00+00:00,Omega,ALLINNERS,2,0,"['mirage', 'ancient']",0,0-2
+2026-01-03 17:15:00+00:00,Dark Knight,Outfit 49,2,0,"['dust2', 'inferno']",0,0-2
+2026-01-03 17:15:00+00:00,NRG,Marsborne,2,1,"['train', 'inferno']",0,1-1
+2026-01-03 17:15:00+00:00,Reign Above,Kraken Seas,2,1,"['train', 'nuke']",0,1-1
+2026-01-03 17:15:00+00:00,Voca,M80,2,1,"['ancient', 'mirage']",0,1-1
+2026-01-03 19:10:00+00:00,NOVAQ,DEPO,2,1,"['ancient', 'train']",0,1-1
+2026-01-04 00:55:00+00:00,F5,Memeories,2,1,"['mirage', 'dust2']",0,1-1
+2026-01-04 07:15:00+00:00,DEPO,ALLINNERS,2,1,"['dust2', 'mirage']",0,1-1
+2026-01-04 07:15:00+00:00,HOTU,BetBoom,3,1,"['ancient', 'mirage', 'dust2']",0,1-2
+2026-01-04 11:30:00+00:00,Prestige,megoshort,2,0,"['overpass', 'ancient']",0,0-2
+2026-01-04 15:00:00+00:00,GamerLegion,Venom,2,2,"['nuke', 'train']",1,2-0
+2026-01-04 15:00:00+00:00,M80,Marsborne,2,1,"['train', 'inferno']",0,1-1
+2026-01-04 15:00:00+00:00,Wildcard,9INE,2,1,"['train', 'inferno']",0,1-1
+2026-01-04 15:15:00+00:00,NRG,Voca,2,1,"['train', 'mirage']",0,1-1
+2026-01-04 19:00:00+00:00,9INE,M80,2,2,"['train', 'ancient']",1,2-0
+2026-01-05 01:40:00+00:00,9INE,NRG,2,0,"['inferno', 'dust2']",0,0-2
+2026-01-05 01:40:00+00:00,NRG,9INE,2,1,"['train', 'overpass']",0,1-1
+2026-01-05 08:00:00+00:00,AaB,OlyBet,2,0,"['inferno', 'ancient']",0,0-2
+2026-01-05 11:10:00+00:00,OlyBet,ALGO,2,0,"['inferno', 'nuke']",0,0-2
+2026-01-05 14:30:00+00:00,ASTRAL,OlyBet,2,0,"['mirage', 'dust2']",0,0-2
+2026-01-06 09:00:00+00:00,japczany,777,2,1,"['nuke', 'ancient']",0,1-1
+2026-01-07 09:00:00+00:00,BRUTE,HyperSpirit,2,0,"['ancient', 'dust2']",0,0-2
+2026-01-07 12:00:00+00:00,CSDIILIT,Washington,2,2,"['train', 'inferno']",1,2-0
+2026-01-08 09:00:00+00:00,MANA,ALGO,2,1,"['ancient', 'overpass']",0,1-1
+2026-01-08 11:55:00+00:00,Bushido Wildcats,Lilmix,2,1,"['mirage', 'inferno']",0,1-1
+2026-01-10 01:00:00+00:00,NRG,Phoenix,2,1,"['train', 'nuke']",0,1-1
+2026-01-10 01:50:00+00:00,Rave,Voca,2,1,"['nuke', 'mirage']",0,1-1
+2026-01-10 06:00:00+00:00,BOSS,Marsborne,2,1,"['overpass', 'inferno']",0,1-1
+2026-01-10 16:30:00+00:00,MASONIC,AaB,2,0,"['overpass', 'ancient']",0,0-2
+2026-01-10 18:15:00+00:00,Rave,Phoenix,2,2,"['ancient', 'nuke']",1,2-0
+2026-01-10 23:35:00+00:00,Rave,Voca,2,0,"['nuke', 'mirage']",0,0-2
+2026-01-11 09:00:00+00:00,BRUTE,Washington,2,1,"['ancient', 'train']",0,1-1
+2026-01-11 11:55:00+00:00,CSDIILIT,HyperSpirit,2,1,"['mirage', 'ancient']",0,1-1
+2026-01-11 20:30:00+00:00,Marsborne,NRG,2,0,"['overpass', 'mirage']",0,0-2
+2026-01-12 09:00:00+00:00,Acend,Ursa,2,1,"['dust2', 'nuke']",0,1-1
+2026-01-12 09:00:00+00:00,MANA,Bushido Wildcats,2,2,"['dust2', 'train']",1,2-0
+2026-01-12 12:30:00+00:00,Bebop,Bushido Wildcats,2,1,"['nuke', 'dust2']",0,1-1
+2026-01-12 16:30:00+00:00,Come Mid,Legion,2,0,"['inferno', 'dust2']",0,0-2
+2026-01-12 18:00:00+00:00,BASEMENT BOYS,777,2,2,"['nuke', 'inferno']",1,2-0
+2026-01-13 09:00:00+00:00,Washington,HyperSpirit,2,0,"['ancient', 'dust2']",0,0-2
+2026-01-13 09:15:00+00:00,Bushido Wildcats,Acend,2,0,"['inferno', 'overpass']",0,0-2
+2026-01-13 12:20:00+00:00,ALLINNERS,los kogutos,2,0,"['ancient', 'dust2']",0,0-2
+2026-01-13 13:20:00+00:00,EYEBALLERS,FaZe,2,2,"['inferno', 'mirage']",1,2-0
+2026-01-13 15:00:00+00:00,ARCRED,BASEMENT BOYS,2,1,"['nuke', 'inferno']",0,1-1
+2026-01-13 15:15:00+00:00,Bebop,Ursa,2,1,"['dust2', 'overpass']",0,1-1
+2026-01-13 16:00:00+00:00,fnatic,Astralis,2,0,"['ancient', 'overpass']",0,0-2
+2026-01-13 18:40:00+00:00,777,The Glecs,2,1,"['mirage', 'dust2']",0,1-1
+2026-01-13 19:20:00+00:00,HOTU,Aurora,2,1,"['overpass', 'nuke']",0,1-1
+2026-01-14 09:00:00+00:00,STATE,FORZE Reload,2,0,"['nuke', 'mirage']",0,0-2
+2026-01-14 11:00:00+00:00,GamerLegion,Passion UA,2,1,"['inferno', 'dust2']",0,1-1
+2026-01-14 14:00:00+00:00,STATE,los kogutos,2,1,"['nuke', 'ancient']",0,1-1
+2026-01-14 15:45:00+00:00,Natus Vincere,Monte,2,1,"['dust2', 'nuke']",0,1-1
+2026-01-14 18:10:00+00:00,BASEMENT BOYS,illwill,2,0,"['mirage', 'nuke']",0,0-2
+2026-01-15 11:45:00+00:00,MOUZ NXT,Impulse GW,2,2,"['mirage', 'ancient']",1,2-0
+2026-01-15 12:50:00+00:00,Inner Circle,3DMAX,2,1,"['dust2', 'nuke']",0,1-1
+2026-01-15 14:45:00+00:00,MANA,Impulse GW,2,2,"['ancient', 'inferno']",1,2-0
+2026-01-15 16:00:00+00:00,Fake do Biru,Keyd Stars,2,2,"['mirage', 'dust2']",1,2-0
+2026-01-15 16:05:00+00:00,Ninjas in Pyjamas,Liquid,2,1,"['ancient', 'mirage']",0,1-1
+2026-01-15 19:45:00+00:00,BASEMENT BOYS,Betclic,2,1,"['mirage', 'nuke']",0,1-1
+2026-01-16 09:00:00+00:00,Acend,Bebop,2,1,"['dust2', 'mirage']",0,1-1
+2026-01-16 11:20:00+00:00,DimoniX,Rebels,2,0,"['nuke', 'dust2']",0,0-2
+2026-01-16 11:20:00+00:00,MINLATE,SAW,2,1,"['mirage', 'dust2']",0,1-1
+2026-01-16 15:40:00+00:00,ARCRED,MINLATE,2,1,"['inferno', 'ancient']",0,1-1
+2026-01-16 18:05:00+00:00,HyperSpirit,BIG,2,1,"['mirage', 'overpass']",0,1-1
+2026-01-16 20:50:00+00:00,SemperFi,megoshort,2,0,"['mirage', 'ancient']",0,0-2
+2026-01-16 22:00:00+00:00,Vasco,Prison Breakers,2,2,"['mirage', 'inferno']",1,2-0
+2026-01-17 01:00:00+00:00,Legacy,Sharks,2,0,"['mirage', 'nuke']",0,0-2
+2026-01-17 09:00:00+00:00,BIG Academy,Truck Drivers,2,0,"['mirage', 'dust2']",0,0-2
+2026-01-17 09:00:00+00:00,Bebop,Metizport,2,1,"['nuke', 'dust2']",0,1-1
+2026-01-17 09:00:00+00:00,Prestige,megoshort,2,0,"['ancient', 'inferno']",0,0-2
+2026-01-17 10:00:00+00:00,Morningstar,EGG,2,1,"['dust2', 'mirage']",0,1-1
+2026-01-17 11:30:00+00:00,Washington,Phantom,2,0,"['dust2', 'nuke']",0,0-2
+2026-01-17 12:30:00+00:00,Johnny Speeds,STATE,2,1,"['overpass', 'train']",0,1-1
+2026-01-17 13:00:00+00:00,The Huns,XDM,2,1,"['dust2', 'mirage']",0,1-1
+2026-01-17 13:10:00+00:00,Liquid,Gentle Mates,2,1,"['nuke', 'inferno']",0,1-1
+2026-01-17 14:00:00+00:00,Betclic,MINLATE,2,1,"['dust2', 'ancient']",0,1-1
+2026-01-17 15:00:00+00:00,los kogutos,FORZE Reload,2,1,"['nuke', 'mirage']",0,1-1
+2026-01-17 16:00:00+00:00,lospegadinhas,internet kings,2,1,"['nuke', 'mirage']",0,1-1
+2026-01-17 16:10:00+00:00,Aurora,GamerLegion,2,0,"['mirage', 'inferno']",0,0-2
+2026-01-17 17:00:00+00:00,STATE,megoshort,2,2,"['inferno', 'mirage']",1,2-0
+2026-01-17 18:10:00+00:00,ENCE,Nuclear TigeRES,2,0,"['dust2', 'ancient']",0,0-2
+2026-01-17 18:45:00+00:00,Ursa,Nemesis,2,1,"['nuke', 'inferno']",0,1-1
+2026-01-17 20:40:00+00:00,Tricked,Johnny Speeds,2,1,"['inferno', 'overpass']",0,1-1
+2026-01-18 01:00:00+00:00,Legacy,MIBR,2,0,"['nuke', 'ancient']",0,0-2
+2026-01-18 07:00:00+00:00,JiJieHao,Just Swing,2,1,"['ancient', 'inferno']",0,1-1
+2026-01-18 09:00:00+00:00,hindsight,Pigeons,2,0,"['nuke', 'mirage']",0,0-2
+2026-01-18 10:00:00+00:00,Rare Atom,UR,2,2,"['inferno', 'ancient']",1,2-0
+2026-01-18 11:00:00+00:00,Astralis,PARIVISION,2,0,"['ancient', 'dust2']",0,0-2
+2026-01-18 11:00:00+00:00,MOUZ NXT,Betclic,2,0,"['mirage', 'nuke']",0,0-2
+2026-01-18 14:00:00+00:00,AaB,HyperSpirit,2,0,"['ancient', 'mirage']",0,0-2
+2026-01-18 15:00:00+00:00,Phantom,Oramond,2,0,"['dust2', 'mirage']",0,0-2
+2026-01-18 17:00:00+00:00,Eternal Fire,Acend,2,2,"['dust2', 'overpass']",1,2-0
+2026-01-18 18:00:00+00:00,AM,UNiTY,2,2,"['dust2', 'ancient']",1,2-0
+2026-01-18 18:00:00+00:00,AaB,Bebop,2,1,"['ancient', 'nuke']",0,1-1
+2026-01-18 18:05:00+00:00,FUT,FURIA,2,1,"['dust2', 'overpass']",0,1-1
+2026-01-18 19:15:00+00:00,Vasco,Four Magic,2,0,"['inferno', 'overpass']",0,0-2
+2026-01-18 23:00:00+00:00,MIBR,Sharks,2,2,"['mirage', 'inferno']",1,2-0
+2026-01-18 23:00:00+00:00,Oruga,Players,2,0,"['mirage', 'dust2']",0,0-2
+2026-01-18 23:00:00+00:00,Sharks,MIBR,3,3,"['dust2', 'overpass', 'ancient']",1,3-0
+2026-01-19 09:00:00+00:00,MASONIC,NAVI Junior,2,1,"['inferno', 'mirage']",0,1-1
+2026-01-19 15:30:00+00:00,Acend,Ursa,2,0,"['overpass', 'nuke']",0,0-2
+2026-01-19 21:00:00+00:00,Charrados,paiN Academy,2,0,"['dust2', 'mirage']",0,0-2
+2026-01-20 09:00:00+00:00,BASEMENT BOYS,MOUZ NXT,2,1,"['nuke', 'train']",0,1-1
+2026-01-20 12:15:00+00:00,BASEMENT BOYS,AaB,2,0,"['ancient', 'inferno']",0,0-2
+2026-01-20 14:00:00+00:00,MANA,magic,2,0,"['dust2', 'ancient']",0,0-2
+2026-01-20 18:00:00+00:00,1win,GenOne,2,2,"['overpass', 'inferno']",1,2-0
+2026-01-20 19:00:00+00:00,Bebop,Ursa,2,0,"['mirage', 'overpass']",0,0-2
+2026-01-20 21:10:00+00:00,Crashers,Oruga,2,0,"['nuke', 'dust2']",0,0-2
+2026-01-21 09:00:00+00:00,ALLINNERS,Bebop,2,1,"['ancient', 'dust2']",0,1-1
+2026-01-21 10:00:00+00:00,9INE,K27,2,1,"['overpass', 'ancient']",0,1-1
+2026-01-21 10:00:00+00:00,BIG Academy,FUT,2,1,"['overpass', 'mirage']",0,1-1
+2026-01-21 10:00:00+00:00,Gentle Mates,Nuclear TigeRES,2,1,"['inferno', 'ancient']",0,1-1
+2026-01-21 10:00:00+00:00,HOTU,Sangal,2,1,"['ancient', 'mirage']",0,1-1
+2026-01-21 12:00:00+00:00,ex-RUBY,Nemiga,2,1,"['ancient', 'dust2']",0,1-1
+2026-01-21 12:15:00+00:00,Fake do Biru,Yawara,2,1,"['overpass', 'mirage']",0,1-1
+2026-01-21 14:20:00+00:00,KOLESIE,fnatic,2,2,"['mirage', 'ancient']",1,2-0
+2026-01-21 15:00:00+00:00,GenOne,BetBoom,2,0,"['dust2', 'nuke']",0,0-2
+2026-01-21 18:00:00+00:00,paiN Academy,Crashers,2,1,"['dust2', 'inferno']",0,1-1
+2026-01-21 18:40:00+00:00,Eternal Fire,MINLATE,2,1,"['overpass', 'nuke']",0,1-1
+2026-01-21 20:10:00+00:00,BIG Academy,9INE,2,1,"['dust2', 'nuke']",0,1-1
+2026-01-21 21:00:00+00:00,ODDIK,Fluxo,2,2,"['ancient', 'nuke']",1,2-0
+2026-01-21 22:15:00+00:00,METANOIA,GameHunters,2,0,"['dust2', 'mirage']",0,0-2
+2026-01-21 23:55:00+00:00,Imperial,RED Canids,2,0,"['mirage', 'nuke']",0,0-2
+2026-01-22 01:05:00+00:00,Nemesis,BC.Game,2,2,"['ancient', 'inferno']",1,2-0
+2026-01-22 01:15:00+00:00,ShindeN,BESTIA,2,0,"['overpass', 'dust2']",0,0-2
+2026-01-22 09:00:00+00:00,UNiTY,GenOne,2,1,"['inferno', 'overpass']",0,1-1
+2026-01-22 09:30:00+00:00,MOUZ NXT,ALLINNERS,2,1,"['mirage', 'dust2']",0,1-1
+2026-01-22 12:00:00+00:00,9z,Keyd Stars,2,2,"['dust2', 'mirage']",1,2-0
+2026-01-22 13:00:00+00:00,BIG Academy,Nemesis,2,1,"['dust2', 'nuke']",0,1-1
+2026-01-22 13:00:00+00:00,Nuclear TigeRES,KOLESIE,2,2,"['nuke', 'ancient']",1,2-0
+2026-01-22 16:00:00+00:00,Prison Breakers,Yawara,2,1,"['dust2', 'mirage']",0,1-1
+2026-01-22 18:05:00+00:00,HEROIC,FURIA,2,0,"['nuke', 'dust2']",0,0-2
+2026-01-22 18:30:00+00:00,FORZE Reload,Eternal Fire,2,1,"['dust2', 'mirage']",0,1-1
+2026-01-22 20:00:00+00:00,9INE,Nuclear TigeRES,3,2,"['dust2', 'nuke', 'ancient']",1,2-1
+2026-01-22 22:00:00+00:00,Players,FOLHA AMARELA,2,1,"['mirage', 'nuke']",0,1-1
+2026-01-23 09:00:00+00:00,MOUZ NXT,AaB,2,1,"['mirage', 'overpass']",0,1-1
+2026-01-23 12:00:00+00:00,Yawara,Fluxo,2,1,"['ancient', 'nuke']",0,1-1
+2026-01-23 12:30:00+00:00,Bebop,Acend,2,0,"['dust2', 'overpass']",0,0-2
+2026-01-23 15:00:00+00:00,FAVBET,Sangal,2,0,"['overpass', 'nuke']",0,0-2
+2026-01-23 16:00:00+00:00,BetBoom,HOTU,2,0,"['dust2', 'overpass']",0,0-2
+2026-01-23 16:00:00+00:00,Gentle Mates,9INE,2,1,"['ancient', 'overpass']",0,1-1
+2026-01-23 17:50:00+00:00,Spirit,PARIVISION,3,1,"['ancient', 'mirage', 'overpass']",0,1-2
+2026-01-23 18:00:00+00:00,Fingers Crossed,Betclic,2,1,"['dust2', 'nuke']",0,1-1
+2026-01-23 18:00:00+00:00,RED Canids,BESTIA Academy,2,2,"['overpass', 'ancient']",1,2-0
+2026-01-23 19:00:00+00:00,ShindeN,Oruga,2,0,"['overpass', 'inferno']",0,0-2
+2026-01-23 20:05:00+00:00,BetBoom,Gentle Mates,2,0,"['overpass', 'nuke']",0,0-2
+2026-01-23 23:50:00+00:00,RED Canids,BESTIA,2,2,"['inferno', 'ancient']",1,2-0
+2026-01-24 01:10:00+00:00,regain,Chicken Coop,2,0,"['ancient', 'overpass']",0,0-2
+2026-01-24 07:00:00+00:00,FlyQuest,Morningstar,2,2,"['dust2', 'ancient']",1,2-0
+2026-01-24 09:00:00+00:00,illwill,FAVBET,2,1,"['dust2', 'inferno']",0,1-1
+2026-01-24 11:00:00+00:00,BIG,Johnny Speeds,2,2,"['overpass', 'dust2']",1,2-0
+2026-01-24 11:00:00+00:00,Lilmix,SemperFi,2,0,"['dust2', 'inferno']",0,0-2
+2026-01-24 12:00:00+00:00,Gaimin Gladiators,Sharks,2,2,"['ancient', 'nuke']",1,2-0
+2026-01-24 13:25:00+00:00,Vasco,Bounty Hunters,2,1,"['mirage', 'ancient']",0,1-1
+2026-01-24 15:00:00+00:00,AM,BRUTE,2,1,"['overpass', 'mirage']",0,1-1
+2026-01-24 15:00:00+00:00,Falcons,Vitality,2,2,"['mirage', 'inferno']",1,2-0
+2026-01-24 15:00:00+00:00,HAVU,STATE,2,2,"['overpass', 'inferno']",1,2-0
+2026-01-24 15:00:00+00:00,Oramond,FAVBET,2,0,"['dust2', 'inferno']",0,0-2
+2026-01-24 18:30:00+00:00,FURIA,PARIVISION,2,0,"['inferno', 'mirage']",0,0-2
+2026-01-24 23:30:00+00:00,MIBR,RED Canids,2,1,"['mirage', 'inferno']",0,1-1
+2026-01-25 09:00:00+00:00,FlyQuest,JiJieHao,2,2,"['dust2', 'ancient']",1,2-0
+2026-01-25 09:00:00+00:00,kONO,AaB,2,0,"['inferno', 'overpass']",0,0-2
+2026-01-25 09:30:00+00:00,1win,MINLATE,2,1,"['inferno', 'ancient']",0,1-1
+2026-01-25 11:30:00+00:00,MOUZ NXT,MANA,2,1,"['ancient', 'dust2']",0,1-1
+2026-01-25 12:30:00+00:00,EGOISTO,Winners,2,2,"['dust2', 'nuke']",1,2-0
+2026-01-25 14:00:00+00:00,Eternal Fire,HyperSpirit,2,1,"['nuke', 'dust2']",0,1-1
+2026-01-25 15:00:00+00:00,Falcons,PARIVISION,2,0,"['inferno', 'dust2']",0,0-2
+2026-01-25 15:00:00+00:00,RED Canids,9z,2,0,"['inferno', 'overpass']",0,0-2
+2026-01-25 19:15:00+00:00,Metizport,Fingers Crossed,2,0,"['ancient', 'nuke']",0,0-2
+2026-01-26 11:30:00+00:00,MASONIC,Acend,2,1,"['ancient', 'mirage']",0,1-1
+2026-01-26 12:30:00+00:00,FORZE Reload,Oramond,2,0,"['dust2', 'mirage']",0,0-2
+2026-01-26 15:00:00+00:00,FAVBET,Nemesis,2,1,"['dust2', 'ancient']",0,1-1
+2026-01-26 18:00:00+00:00,ARCRED,Fingers Crossed,2,0,"['mirage', 'inferno']",0,0-2
+2026-01-26 18:25:00+00:00,AM,BET-M,2,0,"['ancient', 'nuke']",0,0-2
+2026-01-26 18:35:00+00:00,Johnny Speeds,ex-RUBY,2,1,"['mirage', 'dust2']",0,1-1
+2026-01-27 08:00:00+00:00,ALLINNERS,Omega,2,0,"['dust2', 'ancient']",0,0-2
+2026-01-27 08:00:00+00:00,ALTAY,HOTU,2,0,"['nuke', 'dust2']",0,0-2
+2026-01-27 09:00:00+00:00,AM,ex-RUBY,2,0,"['ancient', 'mirage']",0,0-2
+2026-01-27 09:00:00+00:00,ECSTATIC,illwill,2,1,"['nuke', 'mirage']",0,1-1
+2026-01-27 09:30:00+00:00,FAVBET,FORZE Reload,2,1,"['ancient', 'dust2']",0,1-1
+2026-01-27 11:20:00+00:00,ALTAY,NOVAQ,2,0,"['inferno', 'overpass']",0,0-2
+2026-01-27 11:20:00+00:00,mix52,HOTU,2,0,"['overpass', 'dust2']",0,0-2
+2026-01-27 11:45:00+00:00,BetBoom,Omega,2,2,"['ancient', 'dust2']",1,2-0
+2026-01-27 12:00:00+00:00,AaB,Fingers Crossed,2,2,"['ancient', 'mirage']",1,2-0
+2026-01-27 13:05:00+00:00,los kogutos,Johnny Speeds,2,1,"['nuke', 'overpass']",0,1-1
+2026-01-28 08:00:00+00:00,mix52,ALLINNERS,2,0,"['mirage', 'inferno']",0,0-2
+2026-01-28 09:00:00+00:00,Betclic,UNiTY,2,0,"['mirage', 'ancient']",0,0-2
+2026-01-28 09:30:00+00:00,ex-RUBY,KOLESIE,2,1,"['ancient', 'nuke']",0,1-1
+2026-01-28 10:00:00+00:00,HEROIC,PARIVISION,3,1,"['ancient', 'dust2', 'inferno']",0,1-2
+2026-01-28 11:30:00+00:00,MOUZ NXT,FAVBET,2,1,"['ancient', 'dust2']",0,1-1
+2026-01-28 12:30:00+00:00,ENCE,ex-RUBY,2,1,"['nuke', 'mirage']",0,1-1
+2026-01-28 13:05:00+00:00,B8,NRG,2,1,"['inferno', 'dust2']",0,1-1
+2026-01-28 15:10:00+00:00,BetBoom,HOTU,2,2,"['mirage', 'dust2']",1,2-0
+2026-01-28 15:30:00+00:00,Fingers Crossed,magic,2,1,"['dust2', 'inferno']",0,1-1
+2026-01-28 15:55:00+00:00,3DMAX,FUT,2,1,"['dust2', 'ancient']",0,1-1
+2026-01-28 18:00:00+00:00,illwill,ex-RUBY,2,1,"['mirage', 'dust2']",0,1-1
+2026-01-28 19:25:00+00:00,Passion UA,G2,2,0,"['mirage', 'dust2']",0,0-2
+2026-01-29 09:00:00+00:00,UNiTY,1win,2,1,"['overpass', 'inferno']",0,1-1
+2026-01-29 09:30:00+00:00,FORZE Reload,Metizport,2,2,"['ancient', 'nuke']",1,2-0
+2026-01-29 12:00:00+00:00,illwill,1win,2,1,"['inferno', 'dust2']",0,1-1
+2026-01-29 13:00:00+00:00,Aurora,PARIVISION,2,0,"['dust2', 'mirage']",0,0-2
+2026-01-29 15:00:00+00:00,GenOne,AM,2,1,"['ancient', 'dust2']",0,1-1
+2026-01-29 15:30:00+00:00,Ursa,Johnny Speeds,2,0,"['inferno', 'mirage']",0,0-2
+2026-01-29 15:55:00+00:00,Nemiga,ENCE,2,2,"['ancient', 'dust2']",1,2-0
+2026-01-29 18:20:00+00:00,BIG,BET-M,3,2,"['ancient', 'dust2', 'mirage']",1,2-1
+2026-01-29 19:00:00+00:00,1win,Fingers Crossed,2,0,"['inferno', 'ancient']",0,0-2
+2026-01-30 09:00:00+00:00,MASONIC,Sashi,2,0,"['nuke', 'overpass']",0,0-2
+2026-01-30 11:00:00+00:00,SINNERS,1win,3,2,"['overpass', 'ancient', 'dust2']",1,2-1
+2026-01-30 12:00:00+00:00,FAVBET,Betclic,2,0,"['overpass', 'nuke']",0,0-2
+2026-01-30 13:00:00+00:00,NRG,Astralis,2,1,"['inferno', 'overpass']",0,1-1
+2026-01-30 14:20:00+00:00,Nemiga,BIG,2,2,"['dust2', 'ancient']",1,2-0
+2026-01-30 15:30:00+00:00,MINLATE,KOLESIE,2,1,"['nuke', 'ancient']",0,1-1
+2026-01-30 16:45:00+00:00,Marsborne,BESTIA,2,0,"['nuke', 'ancient']",0,0-2
+2026-01-30 18:30:00+00:00,Oramond,magic,2,2,"['mirage', 'inferno']",1,2-0
+2026-01-30 20:20:00+00:00,MIBR,9z,2,2,"['ancient', 'overpass']",1,2-0
+2026-01-31 00:45:00+00:00,Sharks,MIBR,2,0,"['ancient', 'inferno']",0,0-2
+2026-01-31 01:00:00+00:00,THUNDER dOWNUNDER,Mc,2,1,"['inferno', 'overpass']",0,1-1
+2026-01-31 07:00:00+00:00,WATERMELON,K27,2,0,"['nuke', 'ancient']",0,0-2
+2026-01-31 08:00:00+00:00,Mc,Rooster,2,0,"['overpass', 'dust2']",0,0-2
+2026-01-31 10:30:00+00:00,ARCRED,WW,2,2,"['inferno', 'nuke']",1,2-0
+2026-01-31 10:30:00+00:00,FORZE Reload,WHITEBIRD,2,0,"['overpass', 'ancient']",0,0-2
+2026-01-31 11:30:00+00:00,Inner Circle,FAVBET,2,0,"['dust2', 'nuke']",0,0-2
+2026-01-31 13:00:00+00:00,Natus Vincere,PARIVISION,2,2,"['ancient', 'dust2']",1,2-0
+2026-01-31 13:30:00+00:00,K27,WHITEBIRD,2,2,"['dust2', 'overpass']",1,2-0
+2026-01-31 15:20:00+00:00,ex-RUBY,KOLESIE,2,1,"['nuke', 'ancient']",0,1-1
+2026-01-31 15:30:00+00:00,FUT,FURIA,2,2,"['dust2', 'mirage']",1,2-0
+2026-01-31 15:30:00+00:00,Leo,1win,2,0,"['ancient', 'inferno']",0,0-2
+2026-01-31 16:30:00+00:00,Washington,AaB,2,1,"['inferno', 'overpass']",0,1-1
+2026-01-31 18:20:00+00:00,WW,Virtus.pro,2,1,"['inferno', 'dust2']",0,1-1
+2026-01-31 19:20:00+00:00,9z,Sharks,2,1,"['nuke', 'inferno']",0,1-1
+2026-01-31 20:20:00+00:00,FORZE Reload,WHITEBIRD,2,1,"['ancient', 'overpass']",0,1-1
+2026-01-31 22:30:00+00:00,WW,RUSTEC,2,0,"['ancient', 'nuke']",0,0-2
+2026-02-01 00:30:00+00:00,BESTIA,Marsborne,2,1,"['nuke', 'inferno']",0,1-1
+2026-02-01 04:30:00+00:00,Shanghai Sharks,Ding Cuts,2,1,"['mirage', 'ancient']",0,1-1
+2026-02-01 07:00:00+00:00,Nemesis,MUERTA,2,2,"['dust2', 'nuke']",1,2-0
+2026-02-01 09:00:00+00:00,1win,magic,2,1,"['inferno', 'mirage']",0,1-1
+2026-02-01 11:00:00+00:00,BET-M,JUMBO,2,2,"['nuke', 'ancient']",1,2-0
+2026-02-01 12:10:00+00:00,Oramond,Sashi,2,1,"['ancient', 'inferno']",0,1-1
+2026-02-01 13:40:00+00:00,Nuclear TigeRES,BET-M,2,1,"['ancient', 'mirage']",0,1-1
+2026-02-01 15:00:00+00:00,ODDIK,MIBR,2,1,"['ancient', 'inferno']",0,1-1
+2026-02-01 15:30:00+00:00,FUT,G2,2,0,"['ancient', 'dust2']",0,0-2
+2026-02-01 15:30:00+00:00,ex-RUBY,FORZE Reload,2,2,"['ancient', 'dust2']",1,2-0
+2026-02-01 16:15:00+00:00,FURIA,The MongolZ,2,1,"['nuke', 'mirage']",0,1-1
+2026-02-01 18:30:00+00:00,los kogutos,Fingers Crossed,2,1,"['ancient', 'nuke']",0,1-1
+2026-02-01 18:50:00+00:00,Astralis,PARIVISION,3,2,"['ancient', 'dust2', 'overpass']",1,2-1
+2026-02-01 19:15:00+00:00,Oxuji,Nemesis,2,0,"['nuke', 'ancient']",0,0-2
+2026-02-01 19:25:00+00:00,RED Canids,BESTIA,2,1,"['inferno', 'ancient']",0,1-1
+2026-02-01 20:15:00+00:00,JUMBO,BET-M,3,1,"['ancient', 'dust2', 'nuke']",0,1-2
+2026-02-01 23:45:00+00:00,MIBR,RED Canids,2,1,"['ancient', 'nuke']",0,1-1
+2026-02-02 09:00:00+00:00,Nemiga,BET-M,2,1,"['ancient', 'nuke']",0,1-1
+2026-02-02 09:00:00+00:00,WW,Aurora Young Blud,2,0,"['dust2', 'ancient']",0,0-2
+2026-02-02 09:00:00+00:00,ex-RUBY,FAVBET,2,1,"['overpass', 'dust2']",0,1-1
+2026-02-02 12:00:00+00:00,MOUZ NXT,9INE,2,0,"['nuke', 'overpass']",0,0-2
+2026-02-02 12:00:00+00:00,Rebels,Pigeons,2,1,"['nuke', 'dust2']",0,1-1
+2026-02-02 15:25:00+00:00,Betclic,Inner Circle,2,2,"['overpass', 'mirage']",1,2-0
+2026-02-02 15:30:00+00:00,FAVBET,Fingers Crossed,2,2,"['ancient', 'nuke']",1,2-0
+2026-02-02 15:30:00+00:00,FaZe,BC.Game,2,2,"['ancient', 'dust2']",1,2-0
+2026-02-02 15:30:00+00:00,NRG,Falcons,2,1,"['dust2', 'ancient']",0,1-1
+2026-02-02 18:00:00+00:00,Nemesis,BET-M,2,2,"['ancient', 'nuke']",1,2-0
+2026-02-02 18:15:00+00:00,Natus Vincere,FURIA,2,1,"['dust2', 'inferno']",0,1-1
+2026-02-02 18:30:00+00:00,FUT,Astralis,2,0,"['nuke', 'overpass']",0,0-2
+2026-02-03 08:30:00+00:00,ex-RUBY,magic,2,2,"['dust2', 'mirage']",1,2-0
+2026-02-03 09:00:00+00:00,K27,Nemesis,2,2,"['mirage', 'dust2']",1,2-0
+2026-02-03 09:00:00+00:00,WHITEBIRD,Nuclear TigeRES,2,1,"['inferno', 'dust2']",0,1-1
+2026-02-03 09:30:00+00:00,EYEBALLERS,1win,3,2,"['mirage', 'ancient', 'dust2']",1,2-1
+2026-02-03 12:00:00+00:00,SINNERS,GenOne,2,1,"['dust2', 'inferno']",0,1-1
+2026-02-03 12:45:00+00:00,ECSTATIC,Oramond,2,2,"['inferno', 'mirage']",1,2-0
+2026-02-03 13:30:00+00:00,K27,Nuclear TigeRES,2,1,"['nuke', 'ancient']",0,1-1
+2026-02-03 15:30:00+00:00,AM,Sashi,2,1,"['overpass', 'nuke']",0,1-1
+2026-02-03 15:30:00+00:00,FURIA,Astralis,2,1,"['nuke', 'overpass']",0,1-1
+2026-02-03 16:00:00+00:00,ShindeN,9z,2,1,"['nuke', 'overpass']",0,1-1
+2026-02-03 18:00:00+00:00,Omega,VP.Prodigy,2,2,"['mirage', 'nuke']",1,2-0
